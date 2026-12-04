@@ -32,6 +32,7 @@
     <li><a href="#search">Search and coordinates</a><span>Places, addresses, coordinates, crosshair and saved places</span></li>
     <li><a href="#point">Information about a point</a><span>Elevation, weather, snow, avalanches and tides</span></li>
     <li><a href="#viewshed">Viewshed analysis</a><span>What can you see from here?</span></li>
+    <li><a href="#sighting">Sighting compass</a><span>The direction to summits, lakes and places</span></li>
     <li><a href="#trip">Trip planning and guidance</a><span>Public transport, car, walking and cycling</span></li>
     <li><a href="#route">Routes via several places</a><span>Plan, save and follow a route</span></li>
     <li><a href="#transit">Public transport</a><span>Stops and real-time departures</span></li>
@@ -109,7 +110,7 @@
       <h3>Saved places, routes and tracks</h3>
       <p>Turn on <span class="ui">Saved Places</span>, <span class="ui">Routes</span> and <span class="ui">Tracks</span> to see all your places, routes and tracks on the map. Whatever you select in search or in My Trips is always shown.</p>
       <h3>Stops</h3>
-      <p>Turn on <span class="ui">Stops</span> under <b>Public transport</b> to see bus, train, tram and boat stops when you zoom in. See chapter 8.</p>
+      <p>Turn on <span class="ui">Stops</span> under <b>Public transport</b> to see bus, train, tram and boat stops when you zoom in. See chapter 9.</p>
     </div>
     <figure><div class="phone"><img src="../assets/screens/aerial.jpg" alt=""></div><figcaption>Aerial imagery with labels and trails</figcaption></figure>
   </div>
@@ -180,7 +181,7 @@
       <p>Snow depth and ski conditions are calculated daily with NVE's snow model on a 1 × 1 km grid. Local differences such as drifts and bare ridges are not included. Ski conditions are described as <i>bare</i>, <i>little snow</i>, <i>wet snow</i> or <i>dry snow</i>.</p>
       <h3>The buttons on the card</h3>
       <ul>
-        <li><span class="ui">Directions here</span>: plan a trip to the point. See chapter 6.</li>
+        <li><span class="ui">Directions here</span>: plan a trip to the point. See chapter 7.</li>
         <li><span class="ui">View</span>: see what is visible from the point. See chapter 5.</li>
         <li><span class="ui">Close</span> (the cross): closes the card.</li>
       </ul>
@@ -223,8 +224,33 @@
 </section>
 
 <!-- 6 -->
+<section class="sheet chapter" id="sighting">
+  <div class="chapter-head"><div class="num">6</div><h2>Sighting compass</h2><div class="tag">What are you looking at?</div></div>
+  <p class="lead">The sighting compass shows the direction to the most prominent places you can see from the point the viewshed was calculated from. Turn around, and a green arrow points to the place in the direction you are facing, with its name and elevation.</p>
+  <ol class="steps">
+    <li>Calculate the viewshed from a point, see chapter 5.</li>
+    <li>Tap the compass needle in the <span class="ui">View from the point</span> bar to open the sighting compass.</li>
+    <li>Hold your iPhone in front of you and turn slowly. The arrow points to the place closest to the direction you are facing, and below it you see, for example, <i>Turn 35° right</i>. When you are aiming straight at the place, it says <span class="ui">Straight ahead</span>, and the phone gives a light tap.</li>
+    <li>Choose what to show at the bottom: <span class="ui">All</span>, <span class="ui">Summits</span>, <span class="ui">Lakes</span> or <span class="ui">Places</span>.</li>
+    <li>Tap the cross to close the sighting compass.</li>
+  </ol>
+  <h3>The map behind</h3>
+  <p>The map is dimmed behind the arrow, with the viewpoint in the middle of the screen. It turns with the direction you are facing, so the arrow points to the place on the map too. You can zoom with two fingers or with the zoom buttons. Buttons that don't work while the sighting compass is open are greyed out.</p>
+  <h3>How the places are chosen</h3>
+  <table>
+    <tr><th>Type</th><th>What counts</th></tr>
+    <tr><td>Summits</td><td>How much the summit rises above the surrounding terrain, and how important the name is in the Norwegian Mapping Authority's place name register. Mountains are included up to 50 km away, ridges up to 20 km and hills up to 8 km.</td></tr>
+    <tr><td>Lakes</td><td>How large the lake is. Lakes are included up to 50 km away, ponds up to 8 km.</td></tr>
+    <tr><td>Places</td><td>Towns and villages up to 50 km away, and smaller communities nearby.</td></tr>
+  </table>
+  <p>Only places that are visible from the point are included, and two places in almost the same direction are never shown at the same time.</p>
+  <div class="info"><b>Standing somewhere else?</b>The directions apply from the point the viewshed was calculated from. If you are more than 300 metres away, Varde tells you.</div>
+  <div class="tip"><b>Offline</b>If you download the map with <span class="ui">Viewshed and Sighting Compass</span>, both the viewshed and the sighting compass work offline in the area. See chapter 11.</div>
+</section>
+
+<!-- 7 -->
 <section class="sheet chapter" id="trip">
-  <div class="chapter-head"><div class="num">6</div><h2>Trip planning and guidance</h2><div class="tag">Get there</div></div>
+  <div class="chapter-head"><div class="num">7</div><h2>Trip planning and guidance</h2><div class="tag">Get there</div></div>
   <div class="with-shot">
     <div>
       <p class="lead">Tap <span class="ui">Directions here</span> on the info card for a place or a point. The <b>To …</b> card shows the alternatives.</p>
@@ -246,17 +272,18 @@
   <h3>Guidance along the way</h3>
   <ol class="steps">
     <li>Choose an alternative and tap <span class="ui">Start</span>. Guidance can only start when the trip begins where you are.</li>
-    <li>The map follows you with heading up, and the next instruction is shown at the top with the distance to it. The screen stays on while guidance is active. Otherwise it locks as usual, to save battery.</li>
-    <li>Varde reads the instructions aloud. Tap the speaker button to turn <span class="ui">Voice guidance</span> on or off.</li>
+    <li>The map follows you with heading up, and the next instruction is shown at the top with the distance to it. The screen stays on while guidance is active. Otherwise it locks as usual, to save battery. With CarPlay, the map and guidance also appear on the car's display.</li>
+    <li>Varde reads the instructions aloud as you approach each turn, earlier the faster you go. Tap the speaker button to turn <span class="ui">Voice guidance</span> on or off.</li>
     <li>If you go <b>off route</b>, Varde calculates a new route. Without a connection, you are asked to return to the route.</li>
     <li>Tap <span class="ui">End Guidance</span> when you have arrived, or want to stop.</li>
   </ol>
-  <div class="info"><b>CarPlay</b>When your iPhone is connected to a car with CarPlay, the map and guidance appear on the car's display.</div>
+  <h3>Map or compass</h3>
+  <p>Below the instruction, choose <span class="ui">Map</span> or <span class="ui">Compass</span>. The compass ring turns with your iPhone, with the map dimmed behind and you in the middle. The red arrow points where the route goes, and the flag shows the destination. The card below shows the distance, direction and height difference to it. Tap the card to hide it, and <b>i</b> to show it again.</p>
 </section>
 
-<!-- 7 -->
+<!-- 8 -->
 <section class="sheet chapter" id="route">
-  <div class="chapter-head"><div class="num">7</div><h2>Routes via several places</h2><div class="tag">Plan a route</div></div>
+  <div class="chapter-head"><div class="num">8</div><h2>Routes via several places</h2><div class="tag">Plan a route</div></div>
   <p class="lead">A route can visit as many places as you like, and each leg can have its own mode of travel. Drive to the car park, walk to the summit and take the bus home.</p>
   <h3>Creating a route</h3>
   <ol class="steps">
@@ -283,9 +310,9 @@
   <div class="info"><b>Good to know</b>When guidance ends, the route disappears from the map. Save it first if you want to use it again.</div>
 </section>
 
-<!-- 8 -->
+<!-- 9 -->
 <section class="sheet chapter" id="transit">
-  <div class="chapter-head"><div class="num">8</div><h2>Public transport</h2><div class="tag">Entur</div></div>
+  <div class="chapter-head"><div class="num">9</div><h2>Public transport</h2><div class="tag">Entur</div></div>
   <div class="with-shot">
     <div>
       <p class="lead">Varde shows stops for bus, train, metro, tram, boat and air, with real-time departures from Entur.</p>
@@ -299,15 +326,15 @@
       </ul>
       <h3>Stops on the map</h3>
       <p>Turn on <span class="ui">Stops</span> in <span class="ui">Maps and views</span>. Stops appear when you zoom in. Tap a stop to see its departures.</p>
-      <div class="tip"><b>Tip</b>To plan a trip by public transport, see chapter 6. Once you are on your way, guidance tells you where to get off and where to change.</div>
+      <div class="tip"><b>Tip</b>To plan a trip by public transport, see chapter 7. Once you are on your way, guidance tells you where to get off and where to change.</div>
     </div>
     <figure><div class="phone"><img src="../assets/screens/transit.jpg" alt=""></div><figcaption>Departures from Oslo Central Station</figcaption></figure>
   </div>
 </section>
 
-<!-- 9 -->
+<!-- 10 -->
 <section class="sheet chapter" id="tracks">
-  <div class="chapter-head"><div class="num">9</div><h2>My Trips</h2><div class="tag">Tracks, routes and places</div></div>
+  <div class="chapter-head"><div class="num">10</div><h2>My Trips</h2><div class="tag">Tracks, routes and places</div></div>
   <div class="with-shot">
     <div>
       <p class="lead">Tap <span class="ui">My Trips</span> (the hiker at the bottom of the button column). Here you find <b>Tracks</b> you have recorded, <b>Routes</b> you plan to walk and <b>Places</b> you have saved.</p>
@@ -321,7 +348,7 @@
       <ul>
         <li>Tracks and routes are listed folder by folder, like places. Places, tracks and routes share the same folders. Tap a track to show it on the map, and <span class="ui">Hide on Map</span> to remove it. Touch and hold a track and choose <span class="ui">Save as Route</span> to walk it again.</li>
         <li>Tap the share button, <span class="ui">Share as GPX</span>, to send the track as a GPX file by email, to Files or to another app.</li>
-        <li>Swipe left to edit or delete a track or a route. Routes you have created in Varde can be opened again with the navigation arrow. See chapter 7.</li>
+        <li>Swipe left to edit or delete a track or a route. Routes you have created in Varde can be opened again with the navigation arrow. See chapter 8.</li>
       </ul>
       <h3>Routes from other apps</h3>
       <p>Open a GPX file in Varde from Files, Mail or AirDrop, or tap <span class="ui">Import GPX File</span> (the document with a plus). The track in the file is added to <b>Routes</b>, and the waypoints become saved places in their own folder. If you delete the route, the places that came with it are deleted too.</p>
@@ -331,15 +358,15 @@
   </div>
 </section>
 
-<!-- 10 -->
+<!-- 11 -->
 <section class="sheet chapter" id="offline">
-  <div class="chapter-head"><div class="num">10</div><h2>Offline maps</h2><div class="tag">Before you go</div></div>
+  <div class="chapter-head"><div class="num">11</div><h2>Offline maps</h2><div class="tag">Before you go</div></div>
   <p class="lead">Coverage is often poor in the mountains. Download the maps for the area you are heading to while you are online, and they will show without a connection too.</p>
   <ol class="steps">
     <li>Move and zoom the map so it shows the area you want to download.</li>
     <li>Open <span class="ui">Maps and views</span> and tap <span class="ui">Offline maps</span>.</li>
     <li>Tap <span class="ui">Download the visible area</span>.</li>
-    <li>Choose the <span class="ui">Map layer</span>, for example Topographic, and the <span class="ui">Level of detail</span>. Turn on <span class="ui">Include Trails</span> if you want the routes too.</li>
+    <li>Choose the <span class="ui">Map layer</span>, for example Topographic, and the <span class="ui">Level of detail</span>. Turn on <span class="ui">Include Trails</span> if you want the routes too, and <span class="ui">Viewshed and Sighting Compass</span> for elevation data and place names, so the viewshed and the sighting compass work offline.</li>
     <li>Check the area, number of map tiles and storage, and tap <span class="ui">Download</span>.</li>
   </ol>
 
@@ -359,21 +386,22 @@
     <li>The download continues when you close the settings, but stops if the app stays in the background for a long time. It can then be resumed.</li>
     <li>Areas you have viewed on the map are saved too, but only as far as you zoomed in.</li>
     <li>Under <b>Downloaded areas</b> you can see what you have downloaded and how much space it takes. Swipe left to delete an area.</li>
-    <li>Offline, search, weather, snow, avalanche warnings, viewshed analysis and new trip planning do not work, but the map, your position and track recording do.</li>
+    <li>Areas downloaded without the viewshed get an <span class="ui">Add Viewshed</span> button in the list.</li>
+    <li>Offline, search, weather, snow, avalanche warnings and new trip planning do not work. The map, your position and track recording do, and so do the viewshed and the sighting compass in areas downloaded with the viewshed.</li>
   </ul>
   <div class="tip"><b>Tip</b>Download the map at home on Wi-Fi the evening before your trip. Then try airplane mode to check that the map shows.</div>
 </section>
 
-<!-- 11 -->
+<!-- 12 -->
 <section class="sheet chapter" id="privacy">
-  <div class="chapter-head"><div class="num">11</div><h2>Privacy, sources and safety</h2><div class="tag">About Varde</div></div>
+  <div class="chapter-head"><div class="num">12</div><h2>Privacy, sources and safety</h2><div class="tag">About Varde</div></div>
   <h3>Privacy</h3>
   <p>Varde has no server of its own, no account, no tracking and no ads. Coordinates are only sent to the services below when needed, for example to look up the terrain elevation where you are or to plan a trip. Tracks you record are stored only on your device.</p>
 
   <h3>Maps and data</h3>
   <table>
     <tr><th>Source</th><th>Used for</th></tr>
-    <tr><td>Norwegian Mapping Authority</td><td>Topographic maps, nautical charts, terrain elevation, tides, addresses, trails and cabins</td></tr>
+    <tr><td>Norwegian Mapping Authority</td><td>Topographic maps, nautical charts, terrain elevation, tides, addresses, place names, trails and cabins</td></tr>
     <tr><td>Apple</td><td>Maps, aerial imagery, place search and directions for car, walking and cycling</td></tr>
     <tr><td>Entur</td><td>Public transport journeys, stops and real-time departures</td></tr>
     <tr><td>Norwegian Meteorological Institute</td><td>Weather forecasts</td></tr>
@@ -387,7 +415,7 @@
   <div class="warn"><b>Varde is an aid</b>Warnings and elevations are indicative. Always use your own judgement in the mountains and at sea, bring a map and compass on longer trips, and follow the Norwegian Mountain Code (Fjellvettreglene).</div>
   <ul>
     <li>Charge your iPhone before the trip, and consider bringing a power bank. GPS and the screen use power.</li>
-    <li>Download maps for the area before you go (chapter 10).</li>
+    <li>Download maps for the area before you go (chapter 11).</li>
     <li>Check the avalanche warning on varsom.no and the weather forecast before heading into avalanche terrain.</li>
     <li>Tell someone where you are going and when you expect to be back.</li>
   </ul>
