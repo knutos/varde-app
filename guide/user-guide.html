@@ -205,22 +205,22 @@
         <li>Tap <span class="ui">Hide View</span> or the cross to turn it off.</li>
       </ol>
       <h3>How the view is calculated</h3>
-      <p>Varde fetches the terrain model from the Mapping Authority and adds an assumed tree height where the topographic map shows forest. For every place on the map, it checks whether terrain or forest blocks the line of sight. The curvature of the earth and atmospheric refraction are taken into account.</p>
-      <p>If you are in open terrain close to a forest edge, the forest blocks the view in that direction, however far out you zoom.</p>
+      <p>Varde fetches the terrain model from the Mapping Authority and adds an assumed tree height where the topographic map shows forest. For every place on the map, it checks whether terrain or forest blocks the line of sight. Forest is no wall: you can see some way through it. Earth curvature and refraction are included.</p>
+      <p>A forest edge next to you is included at any zoom. If the ground drops steeply from where you stand, you see out over the forest on the slope below.</p>
     </div>
     <figure><div class="phone"><img src="../assets/screens/viewshed.jpg" alt=""></div><figcaption>View from a summit by Gjende</figcaption></figure>
   </div>
 
   <h3>When you are in a forest</h3>
-  <p>If the point is in a forest, two menus appear below the <span class="ui">View from the point</span> bar:</p>
+  <p>If the point is in a forest, two menus appear below the <span class="ui">View from the point</span> bar. Below the treetops, the trees block most of the view, and Varde suggests a lookout tower.</p>
   <table>
     <tr><th>Menu</th><th>Options</th></tr>
     <tr><td>Tower / On the ground</td><td>How high above the ground you are, for example in a lookout tower: 0–50 metres. Eye height is added on top.</td></tr>
     <tr><td>Forest</td><td>The assumed height of the forest: 5–30 metres (15 m by default), or <span class="ui">Ignore all forest</span> to use the terrain only.</td></tr>
+    <tr><td>Forest density</td><td><span class="ui">Dense</span>, <span class="ui">Normal</span> or <span class="ui">Sparse</span>: the view reaches about 20, 50 or 150 m through the forest. Sparse suits mountain birch forest.</td></tr>
     <tr><td>No forest where I stand</td><td>A switch in the Forest menu. Use it when the map shows forest where it has actually been felled or cleared. The forest around you is then treated as open terrain.</td></tr>
   </table>
-  <div class="info"><b>The point is in a forest</b>If you are below the treetops, the trees around you block most of the view. Varde tells you so and suggests choosing a lookout tower to see over the trees.</div>
-  <div class="warn"><b>Limitations</b>Forest is read from the colour of the topographic map, and its height is an assumption. Clear-cuts, single trees, buildings and small openings are not included. Use the analysis as a good impression, not as the final word.</div>
+  <div class="warn"><b>Limitations</b>Forest is read from the colour of the topographic map, and its height and density are assumptions. Clear-cuts, single trees, buildings and small openings are not included. Use the analysis as a good impression, not as the final word.</div>
 </section>
 
 <!-- 6 -->
@@ -228,16 +228,17 @@
   <div class="chapter-head"><div class="num">6</div><h2>Sighting compass</h2><div class="tag">What are you looking at?</div></div>
   <div class="with-shot">
     <div>
-    <p class="lead">The sighting compass shows the direction to the most prominent places you can see from the point the viewshed was calculated from. Turn around, and a green arrow points to the place in the direction you are facing, with its name and elevation.</p>
+    <p class="lead">The sighting compass shows the direction to the most prominent places you can see from the viewpoint. Turn around, and a green arrow points to the place in the direction you are facing, with its name, elevation and a small map.</p>
     <ol class="steps">
       <li>Calculate the viewshed from a point, see chapter 5.</li>
-      <li>Tap the compass needle in the <span class="ui">View from the point</span> bar to open the sighting compass.</li>
-      <li>Hold your iPhone in front of you and turn slowly. The arrow points to the place closest to the direction you are facing, and below it you see, for example, <i>Turn 35° right</i>. When you are aiming straight at the place, it says <span class="ui">Straight ahead</span>, and the phone gives a light tap.</li>
+      <li>Tap the compass needle in the <span class="ui">View from the point</span> bar to open it.</li>
+      <li>Hold your iPhone in front of you and turn slowly. The arrow points to the place closest to where you are facing, and below it you see, for example, <i>Turn 35° right</i>. When you are aiming straight at the place, it says <span class="ui">Straight ahead</span>, and the phone gives a light tap. Distant places get a smaller arrow.</li>
       <li>Choose what to show at the bottom: <span class="ui">All</span>, <span class="ui">Summits</span>, <span class="ui">Lakes</span> or <span class="ui">Places</span>.</li>
       <li>Tap the cross to close the sighting compass.</li>
     </ol>
-    <h3>The map behind</h3>
-    <p>The map is dimmed behind the arrow, with the viewpoint in the middle of the screen. It turns with the direction you are facing, so the arrow points to the place on the map too. You can zoom with two fingers or with the zoom buttons.</p>
+    <h3>The maps</h3>
+    <p>The map is dimmed behind the arrow, with the viewpoint in the middle of the screen. It turns with the direction you are facing, so the arrow points to the place on the map too. Zoom with two fingers or the zoom buttons. The other buttons are hidden.</p>
+    <p>The small map at the top shows the place and a line from where you stand, and turns with the map behind. Tap it to hide it, and tap the map button to show it.</p>
     </div>
     <figure><div class="phone"><img src="../assets/screens/sightdial.jpg" alt=""></div><figcaption>The sighting compass from Besseggen</figcaption></figure>
   </div>
@@ -245,12 +246,11 @@
   <h3>How the places are chosen</h3>
   <table>
     <tr><th>Type</th><th>What counts</th></tr>
-    <tr><td>Summits</td><td>How much the summit rises above the surrounding terrain, and how important the name is in the place name register. Mountains are included up to 50 km away, ridges up to 20 km and hills up to 8 km.</td></tr>
+    <tr><td>Summits</td><td>How much the summit rises above the surrounding terrain, and how important the name is in the place name register. Mountains are included up to 50 km away, ridges up to 20 km and hills up to 8 km. A summit is included when you can see most of the mountain.</td></tr>
     <tr><td>Lakes</td><td>How large the lake is. Lakes are included up to 50 km away, ponds up to 8 km.</td></tr>
     <tr><td>Places</td><td>Towns and villages up to 50 km away, and smaller communities nearby.</td></tr>
   </table>
-  <p>Only visible places are included, and never two in almost the same direction.</p>
-  <div class="info"><b>Standing somewhere else?</b>The directions apply from the viewpoint. If you are more than 300 m away, Varde tells you.</div>
+  <p>Only visible places are included, and never two in almost the same direction. The directions apply from the viewpoint. If you are more than 300 m away, Varde tells you.</p>
   <div class="tip"><b>Offline</b>Download the map with <span class="ui">Viewshed and Sighting Compass</span> to use both offline. See chapter 11.</div>
 </section>
 
