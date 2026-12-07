@@ -87,6 +87,9 @@
         <tr><td>Apple Maps</td><td>Cities, roads and places worldwide</td></tr>
         <tr><td>Topographic</td><td>Hiking in Norway: contours, paths, bogs, forest and hill shading</td></tr>
         <tr><td>Greyscale</td><td>The topographic map in grey, so whatever you put on top stands out</td></tr>
+        <tr><td>New Topographic (Beta)</td><td>The Mapping Authority's new topographic map, which also covers Svalbard and Jan Mayen</td></tr>
+        <tr><td>New Greyscale (Beta)</td><td>The new topographic map in grey</td></tr>
+        <tr><td>New Simplified (Beta)</td><td>A simpler map with fewer details</td></tr>
         <tr><td>Toporaster</td><td>The Mapping Authority's classic paper map style</td></tr>
         <tr><td>Nautical chart</td><td>Boating and the coast: depths, skerries and navigation marks</td></tr>
         <tr><td>Aerial imagery</td><td>See the terrain, forest and buildings as they are</td></tr>
@@ -104,9 +107,11 @@
     <div>
       <h3>Cabins</h3>
       <p>Turn on <span class="ui">Cabins</span> under <b>Outdoors</b>. Norwegian Trekking Association (DNT) cabins are red and other cabins blue, with the same symbols as ut.no. Cabins appear when you zoom in.</p>
-      <p>Tap a cabin to see whether it is staffed, self-service or no-service, how many beds it has, whether it is locked with the DNT key, and a link to ut.no or the cabin's website.</p>
+      <p>Tap a cabin to see whether it is staffed, self-service or no-service, how many beds it has, whether it is locked with the DNT key, and a link to <span class="ui">More on ut.no</span> or the cabin's website. Links to ut.no that no longer work are not shown.</p>
       <h3>Trails</h3>
       <p>Turn on <span class="ui">Trails</span> for marked hiking and cycling routes from the national trail database. Tap a route to see its name, type, marking, grading (easy, medium, demanding or expert) and who maintains it.</p>
+      <h3>Property boundaries</h3>
+      <p>Turn on <span class="ui">Property boundaries</span> under <b>Property</b> to see the boundaries between properties from the Norwegian cadastre (Matrikkelen). The boundaries appear when you zoom in, and zoomed all the way in, each property shows its cadastral number.</p>
       <h3>Saved places, routes and tracks</h3>
       <p>Turn on <span class="ui">Saved Places</span>, <span class="ui">Routes</span> and <span class="ui">Tracks</span> to see all your places, routes and tracks on the map. Whatever you select in search or in My Trips is always shown.</p>
       <h3>Stops</h3>
@@ -196,7 +201,7 @@
   <div class="chapter-head"><div class="num">5</div><h2>Viewshed analysis</h2><div class="tag">What can you see from here?</div></div>
   <div class="with-shot">
     <div>
-      <p class="lead">The viewshed analysis shows which parts of the terrain you can see from a point. The visible area is coloured magenta on the map.</p>
+      <p class="lead">The viewshed analysis shows which parts of the terrain you can see from a point. The visible area is coloured orange on the map.</p>
       <ol class="steps">
         <li>Touch and hold the point you want to look from, or search for it.</li>
         <li>Tap <span class="ui">View</span> on the info card.</li>
@@ -205,7 +210,7 @@
         <li>Tap <span class="ui">Hide View</span> or the cross to turn it off.</li>
       </ol>
       <h3>How the view is calculated</h3>
-      <p>Varde fetches the terrain model from the Mapping Authority and adds an assumed tree height where the topographic map shows forest. For every place on the map, it checks whether terrain or forest blocks the line of sight. Forest is no wall: you can see some way through it. Earth curvature and refraction are included.</p>
+      <p>Varde uses the Mapping Authority's terrain model and measures tree height from its laser data: the surface model minus the terrain. For every place on the map, it checks whether terrain or forest blocks the view. Forest is no wall: you can see some way through it. Earth curvature and refraction are included.</p>
       <p>A forest edge next to you is included at any zoom. If the ground drops steeply from where you stand, you see out over the forest on the slope below.</p>
     </div>
     <figure><div class="phone"><img src="../assets/screens/viewshed.jpg" alt=""></div><figcaption>View from a summit by Gjende</figcaption></figure>
@@ -216,11 +221,11 @@
   <table>
     <tr><th>Menu</th><th>Options</th></tr>
     <tr><td>Tower / On the ground</td><td>How high above the ground you are, for example in a lookout tower: 0–50 metres. Eye height is added on top.</td></tr>
-    <tr><td>Forest</td><td>The assumed height of the forest: 5–30 metres (15 m by default), or <span class="ui">Ignore all forest</span> to use the terrain only.</td></tr>
+    <tr><td>Forest</td><td><span class="ui">Measured height</span> (default), or the forest in the topographic map when offline. Choose 5–30 m for the map's forest at a fixed height, or <span class="ui">Ignore all forest</span>.</td></tr>
     <tr><td>Forest density</td><td><span class="ui">Dense</span>, <span class="ui">Normal</span> or <span class="ui">Sparse</span>: the view reaches about 20, 50 or 150 m through the forest. Sparse suits mountain birch forest.</td></tr>
-    <tr><td>No forest where I stand</td><td>A switch in the Forest menu. Use it when the map shows forest where it has actually been felled or cleared. The forest around you is then treated as open terrain.</td></tr>
+    <tr><td>No forest where I stand</td><td>A switch in the Forest menu. Use it when the map or the measurements show forest where it has actually been felled or cleared. The forest around you is then treated as open terrain.</td></tr>
   </table>
-  <div class="warn"><b>Limitations</b>Forest is read from the colour of the topographic map, and its height and density are assumptions. Clear-cuts, single trees, buildings and small openings are not included. Use the analysis as a good impression, not as the final word.</div>
+  <div class="warn"><b>Limitations</b>The laser data may be a few years old, and buildings block the view too. How far you can see through the forest is an assumption. Use the analysis as a good impression, not as the final word.</div>
 </section>
 
 <!-- 6 -->
@@ -238,7 +243,7 @@
     </ol>
     <h3>The maps</h3>
     <p>The map is dimmed behind the arrow, with the viewpoint in the middle of the screen. It turns with the direction you are facing, so the arrow points to the place on the map too. Zoom with two fingers or the zoom buttons. The other buttons are hidden.</p>
-    <p>The small map at the top shows the place and a line from where you stand, and turns with the map behind. Tap it to hide it, and tap the map button to show it.</p>
+    <p>The small map at the top shows the place and a line from where you stand, in the same map you have chosen, and turns with the map behind. Pinch it to zoom in and out. Tap it to hide it, and tap the map button to show it.</p>
     </div>
     <figure><div class="phone"><img src="../assets/screens/sightdial.jpg" alt=""></div><figcaption>The sighting compass from Besseggen</figcaption></figure>
   </div>

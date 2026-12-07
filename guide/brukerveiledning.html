@@ -87,6 +87,9 @@
         <tr><td>Apple Kart</td><td>Byer, veier og steder i hele verden</td></tr>
         <tr><td>Topografisk</td><td>Tur i Norge: høydekurver, stier, myr, skog og terrengskygge</td></tr>
         <tr><td>Gråtone</td><td>Topografisk kart i grått, så det du legger oppå, synes godt</td></tr>
+        <tr><td>Nytt topografisk (beta)</td><td>Kartverkets nye topografiske kart, som også dekker Svalbard og Jan Mayen</td></tr>
+        <tr><td>Ny gråtone (beta)</td><td>Det nye topografiske kartet i grått</td></tr>
+        <tr><td>Nytt forenklet (beta)</td><td>Et enklere kart med færre detaljer</td></tr>
         <tr><td>Toporaster</td><td>Kartverkets klassiske papirkartstil</td></tr>
         <tr><td>Sjøkart</td><td>Båt og kyst: dybder, skjær og merker</td></tr>
         <tr><td>Flyfoto</td><td>Se terrenget, skogen og bebyggelsen som det er</td></tr>
@@ -104,9 +107,11 @@
     <div>
       <h3>Hytter</h3>
       <p>Slå på <span class="ui">Hytter</span> under <b>Tur</b>. DNT-hytter vises i rødt og andre hytter i blått, med de samme symbolene som på ut.no. Hyttene vises når du zoomer inn.</p>
-      <p>Trykk på en hytte for å se om den er betjent, selvbetjent eller ubetjent, hvor mange senger den har, om den er låst med DNT-nøkkel, og en lenke til <span class="ui">Mer på ut.no</span> eller hyttas nettside.</p>
+      <p>Trykk på en hytte for å se om den er betjent, selvbetjent eller ubetjent, hvor mange senger den har, om den er låst med DNT-nøkkel, og en lenke til <span class="ui">Mer på ut.no</span> eller hyttas nettside. Lenker til ut.no som ikke lenger virker, vises ikke.</p>
       <h3>Turruter</h3>
       <p>Slå på <span class="ui">Turruter</span> for merkede fotruter og sykkelruter fra Turrutebasen. Trykk på en rute for å se navnet, typen, merkingen, graderingen (enkel, middels, krevende eller ekspert) og hvem som holder den ved like.</p>
+      <h3>Eiendomsgrenser</h3>
+      <p>Slå på <span class="ui">Eiendomsgrenser</span> under <b>Eiendom</b> for å se grensene mellom eiendommer fra Matrikkelen. Grensene vises når du zoomer inn, og helt inne står gårds- og bruksnummeret på hver eiendom.</p>
       <h3>Lagrede steder, ruter og spor</h3>
       <p>Slå på <span class="ui">Lagrede steder</span>, <span class="ui">Ruter</span> og <span class="ui">Spor</span> for å se alle stedene, rutene og sporene dine i kartet. Det du velger i søket eller i Mine turer, vises uansett.</p>
       <h3>Holdeplasser</h3>
@@ -196,7 +201,7 @@
   <div class="chapter-head"><div class="num">5</div><h2>Siktanalyse</h2><div class="tag">Hva kan du se herfra?</div></div>
   <div class="with-shot">
     <div>
-      <p class="lead">Siktanalysen viser hvilke deler av terrenget du kan se fra et punkt. Det synlige området farges magenta i kartet.</p>
+      <p class="lead">Siktanalysen viser hvilke deler av terrenget du kan se fra et punkt. Det synlige området farges oransje i kartet.</p>
       <ol class="steps">
         <li>Hold fingeren på punktet du vil se fra, eller søk det opp.</li>
         <li>Trykk <span class="ui">Sikt</span> i infokortet.</li>
@@ -205,7 +210,7 @@
         <li>Trykk <span class="ui">Skjul sikt</span> eller krysset for å slå den av.</li>
       </ol>
       <h3>Slik regnes sikten ut</h3>
-      <p>Varde henter terrengmodellen fra Kartverket og legger til en antatt trehøyde der topokartet viser skog. For hvert sted i kartet sjekkes det om terreng eller skog stenger på veien dit. Skogen er ingen vegg: du ser et stykke gjennom den. Jordkrumning og lysbrytning regnes med.</p>
+      <p>Varde henter terrengmodellen fra Kartverket, og trehøyden måles med Kartverkets laserdata: overflatemodellen, som har med trær og bygninger, minus terrenget. For hvert sted i kartet sjekkes det om terreng eller skog stenger på veien dit. Skogen er ingen vegg: du ser et stykke gjennom den. Jordkrumning og lysbrytning regnes med.</p>
       <p>En skogkant like ved deg regnes med, uansett zoom. Faller bakken bratt fra der du står, ser du ut over skogen i lia nedenfor.</p>
     </div>
     <figure><div class="phone"><img src="../assets/screens/viewshed.jpg" alt=""></div><figcaption>Sikt fra en topp ved Gjende</figcaption></figure>
@@ -216,11 +221,11 @@
   <table>
     <tr><th>Meny</th><th>Valg</th></tr>
     <tr><td>Tårn / På bakken</td><td>Hvor høyt over bakken du står, for eksempel i et utkikkstårn: 0–50 meter. Øyehøyden kommer i tillegg.</td></tr>
-    <tr><td>Skog</td><td>Antatt høyde på skogen: 5–30 meter (standard 15 m), eller <span class="ui">Se bort fra all skog</span> for å regne med bare terrenget.</td></tr>
+    <tr><td>Skog</td><td><span class="ui">Målt høyde</span> (standard), eller skogen i topokartet uten nett. Velg 5–30 m for skogen i topokartet med fast høyde, eller <span class="ui">Se bort fra all skog</span>.</td></tr>
     <tr><td>Hvor tett skogen er</td><td><span class="ui">Tett</span>, <span class="ui">Vanlig</span> eller <span class="ui">Glissen</span>: sikten går om lag 20, 50 eller 150 m gjennom skogen. Glissen passer i fjellskog.</td></tr>
-    <tr><td>Ingen skog der jeg står</td><td>Bryter i Skog-menyen. Bruk den når kartet viser skog der det i virkeligheten er hogd eller ryddet. Da regnes skogen rundt deg som åpent lende.</td></tr>
+    <tr><td>Ingen skog der jeg står</td><td>Bryter i Skog-menyen. Bruk den når kartet eller målingene viser skog der det i virkeligheten er hogd eller ryddet. Da regnes skogen rundt deg som åpent lende.</td></tr>
   </table>
-  <div class="warn"><b>Begrensninger</b>Skogen leses av fargen i topokartet, og høyden og tettheten er antakelser. Hogstfelt, enkelttrær, bygninger og små åpninger kommer ikke med. Bruk analysen som et godt inntrykk, ikke som en fasit.</div>
+  <div class="warn"><b>Begrensninger</b>Laserdataene kan være noen år gamle, og bygninger stenger også. Hvor langt du ser gjennom skogen, er en antakelse. Bruk analysen som et godt inntrykk, ikke som en fasit.</div>
 </section>
 
 <!-- 6 -->
@@ -238,7 +243,7 @@
     </ol>
     <h3>Kartene</h3>
     <p>Kartet ligger dempet bak pila, med punktet sikten vises fra midt på skjermen. Det dreies etter retningen du ser, så pila peker mot stedet også i kartet. Du kan zoome med to fingre eller med zoomknappene. De andre knappene er skjult mens sikteskiven er åpen.</p>
-    <p>Det lille kartet øverst viser stedet og en linje fra der du står, og dreies med kartet bak. Trykk på det for å skjule det, og på kartknappen for å vise det.</p>
+    <p>Det lille kartet øverst viser stedet og en linje fra der du står, i det samme kartet som du har valgt, og dreies med kartet bak. Knip på det for å zoome inn og ut. Trykk på det for å skjule det, og på kartknappen for å vise det.</p>
     </div>
     <figure><div class="phone"><img src="../assets/screens/sightdial.jpg" alt=""></div><figcaption>Sikteskiven fra Besseggen</figcaption></figure>
   </div>
