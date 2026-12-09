@@ -221,3 +221,18 @@ footer a { color: #fff; }
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
+
+/* Klokkeramme og bilskjerm rundt skjermbildene fra Apple Watch og CarPlay */
+.watch {
+  width: 200px; border-radius: 56px; padding: 14px; background: linear-gradient(145deg, #4a4f55, #15181c);
+  box-shadow: 0 30px 60px -25px rgba(0, 0, 0, 0.55), inset 0 0 0 2px rgba(255, 255, 255, 0.14);
+}
+.watch img { display: block; width: 100%; }
+.carplay {
+  border-radius: 22px; padding: 10px; background: linear-gradient(145deg, #2b3138, #0d1014);
+  box-shadow: 0 30px 60px -25px rgba(0, 0, 0, 0.55), inset 0 0 0 1.5px rgba(255, 255, 255, 0.12);
+}
+.carplay img { display: block; width: 100%; border-radius: 14px; }
+.devices { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 28px; }
+.devices .carplay { width: 100%; max-width: 560px; }
+@media (max-width: 900px) { .watch { width: 160px; border-radius: 44px; padding: 11px; } }

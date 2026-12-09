@@ -15,7 +15,7 @@
   <div class="kicker">Brukerveiledning</div>
   <h1>Varde</h1>
   <p class="sub">Kart for tur og reise i Norge. Alt du trenger å vite for å komme i gang og få mest mulig ut av appen.</p>
-  <div class="meta">For iPhone · Utgave november 2026</div>
+  <div class="meta">For iPhone og Apple Watch · Utgave desember 2026</div>
   <div class="phones">
     <div class="phone low"><img src="../assets/screens/viewshed.jpg" alt=""></div>
     <div class="phone"><img src="../assets/screens/map.jpg" alt=""></div>
@@ -38,6 +38,9 @@
     <li><a href="#kollektiv">Kollektivtrafikk</a><span>Holdeplasser og sanntidsavganger</span></li>
     <li><a href="#spor">Mine turer</a><span>Spor, ruter og lagrede steder</span></li>
     <li><a href="#uten-nett">Kart uten nett</a><span>Last ned før du drar</span></li>
+    <li><a href="#skred">Snøskredterreng</a><span>Bratt terreng og utløpsområder</span></li>
+    <li><a href="#sikkerhet">Sikkerhet</a><span>Nødposisjon og turplan</span></li>
+    <li><a href="#klokke">Apple Watch, låseskjerm og CarPlay</a><span>Følg turen uten å ta fram telefonen</span></li>
     <li><a href="#personvern">Personvern, kilder og sikkerhet</a><span>Hva skjer med dataene dine</span></li>
   </ol>
   <div class="intro-box">
@@ -55,7 +58,7 @@
       <h3>Skjermbildet</h3>
       <ul>
         <li><b>Søkefeltet</b> øverst: søk etter steder, adresser og koordinater.</li>
-        <li><b>Knapperaden</b> til høyre: kartvalg, følgemodus, trådkors, nærmeste holdeplass og Mine turer, og under dem zoom inn og ut.</li>
+        <li><b>Knapperaden</b> til høyre: kartvalg, følgemodus, trådkors, nærmeste holdeplass, Mine turer og Sikkerhet (SOS), og under dem zoom inn og ut.</li>
         <li><b>Panelet</b> nederst, like bredt som søkefeltet: fart, høyde over havet, nøyaktigheten på posisjonen og koordinatene der du står. Det vises når kartet følger deg (blå pil) eller trådkorset er på. Knappen <span class="ui">Vis info for posisjonen din</span> åpner et infokort for stedet du står.</li>
       </ul>
       <p>Du flytter kartet med én finger, zoomer ved å klype og roterer med to fingre.</p>
@@ -72,6 +75,7 @@
     <div class="control"><div class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M12 9v6M9 12h6"/></svg></div><div><b>Trådkors</b>Viser et trådkors midt i kartet med koordinater og høyde for punktet under. Flytt kartet for å flytte trådkorset.</div></div>
     <div class="control"><div class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="6" y="3" width="12" height="14" rx="3"/><path d="M6 11h12M9 21l1.5-4M15 21l-1.5-4"/></svg></div><div><b>Nærmeste holdeplass</b>Finner holdeplassen det er kortest å gå til, med gangvei og avganger.</div></div>
     <div class="control"><div class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5" fill="currentColor"/></svg></div><div><b>Mine turer</b>Ta opp spor, og se sporene, rutene og stedene dine. En rød prikk viser at et spor tas opp.</div></div>
+    <div class="control"><div class="k" style="font-size:7pt;font-weight:800">SOS</div><div><b>Sikkerhet</b>Nødposisjon til å lese opp for 112, og turplan. En prikk viser at en turplan pågår. Se kapittel 13.</div></div>
   </div>
 </section>
 
@@ -112,6 +116,8 @@
       <p>Slå på <span class="ui">Turruter</span> for merkede fotruter og sykkelruter fra Turrutebasen. Trykk på en rute for å se navnet, typen, merkingen, graderingen (enkel, middels, krevende eller ekspert) og hvem som holder den ved like.</p>
       <h3>Eiendomsgrenser</h3>
       <p>Slå på <span class="ui">Eiendomsgrenser</span> under <b>Eiendom</b> for å se grensene mellom eiendommer fra Matrikkelen. Grensene vises når du zoomer inn, og helt inne står gårds- og bruksnummeret på hver eiendom.</p>
+      <h3>Snøskred</h3>
+      <p>Slå på <span class="ui">Bratt terreng</span> og <span class="ui">Utløpsområder</span> under <b>Snøskred</b> for bratthetskartet og utløpsområdene fra NVE. Se kapittel 12.</p>
       <h3>Lagrede steder, ruter og spor</h3>
       <p>Slå på <span class="ui">Lagrede steder</span>, <span class="ui">Ruter</span> og <span class="ui">Spor</span> for å se alle stedene, rutene og sporene dine i kartet. Det du velger i søket eller i Mine turer, vises uansett.</p>
       <h3>Holdeplasser</h3>
@@ -181,7 +187,7 @@
   <div class="with-shot">
     <div>
       <h3>Værmelding</h3>
-      <p>Trykk på raden <span class="ui">Vær nå</span> for å åpne en detaljert <span class="ui">Værmelding</span> med været nå, vind, luftfuktighet, lufttrykk og skydekke, en oversikt over <b>Neste 24 timer</b> og <b>Kommende dager</b>.</p>
+      <p>Trykk på raden <span class="ui">Vær nå</span> for å åpne en detaljert <span class="ui">Værmelding</span> med været nå, vind, luftfuktighet, lufttrykk og skydekke, en oversikt over <b>Neste 24 timer</b> og <b>Kommende dager</b>. Uten nett vises den siste værmeldingen Varde har hentet i nærheten, med når den ble oppdatert.</p>
       <h3>Snø og skiføre</h3>
       <p>Snødybde og skiføre er beregnet daglig med NVEs snømodell i ruter på 1 × 1 km. Lokale forskjeller som skavler og bart på rabber kommer ikke med. Skiføret beskrives som <i>bart</i>, <i>lite snø</i>, <i>fuktig snø</i> eller <i>tørr snø</i>.</p>
       <h3>Knappene i kortet</h3>
@@ -274,10 +280,10 @@
       </ul>
       <h3>Hvor reisen starter</h3>
       <p>Som standard starter reisen <span class="ui">Fra din posisjon</span>. Trykk på den for å <span class="ui">Velg hvor reisen starter</span>, og søk opp et annet sted.</p>
-      <h3>Høydeprofil</h3>
-      <p>Trykk <span class="ui">Høydeprofil</span> for å se hvor mye ruten går opp og ned, og det høyeste og laveste punktet.</p>
+      <h3>Gangtid, høydemeter og dagslys</h3>
+      <p>Gangtiden regner med bakkene, og gangruter viser høydemeterne opp, for eksempel <i>↗ 346 m</i>. Rekker du ikke fram før det blir mørkt, står det i oransje. <span class="ui">Høydeprofil</span> viser ruten opp og ned.</p>
     </div>
-    <figure><div class="phone"><img src="../assets/screens/trip.jpg" alt=""></div><figcaption>Veibeskrivelse til Gjendebu</figcaption></figure>
+    <figure><div class="phone"><img src="../assets/screens/walk.jpg" alt=""></div><figcaption>Gjendesheim–Memurubu til fots</figcaption></figure>
   </div>
 
   <div class="with-shot">
@@ -285,7 +291,7 @@
       <h3>Veiledning underveis</h3>
       <ol class="steps">
         <li>Velg et alternativ, og trykk <span class="ui">Start</span>. Veiledningen kan bare starte når reisen går fra der du står.</li>
-        <li>Kartet følger deg med kurs opp, og neste instruksjon vises øverst med avstanden dit. Skjermen holder seg på så lenge veiledningen pågår. Ellers låses den som vanlig, for å spare strøm. Med CarPlay vises kartet og veiledningen også på bilens skjerm.</li>
+        <li>Kartet følger deg med kurs opp, og neste instruksjon vises øverst med avstanden dit. Skjermen holder seg på så lenge veiledningen pågår. Med CarPlay vises kartet og veiledningen også på bilens skjerm.</li>
         <li>Varde leser instruksjonene høyt når du nærmer deg svingen, tidligere jo fortere du farer. Trykk på høyttalerknappen for å slå <span class="ui">Opplesning</span> av eller på.</li>
         <li>Kommer du <b>utenfor ruten</b>, beregner Varde en ny rute. Uten nett får du beskjed om å gå tilbake til ruten.</li>
         <li>Trykk <span class="ui">Avslutt veiledning</span> når du er framme, eller vil stoppe.</li>
@@ -319,7 +325,7 @@
   <div class="tip"><b>Raskere rekkefølge</b>Finnes det en rekkefølge der du er framme minst ett minutt tidligere, foreslår Varde den. Trykk <span class="ui">Bruk</span> for å bytte. Første stopp står fast, og ender ruten der den startet, står også det siste fast.</div>
   <h3>Lagre og følg ruten</h3>
   <ul>
-    <li><span class="ui">Lagre rute</span> gir ruten navn, notat og mappe, og legger den under <b>Ruter</b> i Mine turer. <span class="ui">Høydeprofil</span> viser hele ruten.</li>
+    <li><span class="ui">Lagre rute</span> gir ruten navn, notat og mappe, og legger den under <b>Ruter</b> i Mine turer. <span class="ui">Høydeprofil</span> viser hele ruten. Over <span class="ui">Start</span> står det når det blir mørkt, og om ruten går i skredterreng.</li>
     <li><span class="ui">Start</span> veileder deg stopp for stopp. Står du ikke ved første stopp, går veiledningen dit først. Øverst ser du hvilket stopp du er på vei til og hva som kommer etterpå. Når du er framme, fortsetter veiledningen til neste stopp, beregnet fra der du er. <span class="ui">Hopp over</span> går rett videre til neste stopp.</li>
     <li>En lagret rute åpner du igjen med navigasjonspilen ved ruten i Mine turer, <span class="ui">Åpne i ruteplanleggeren</span>. Trykk så <span class="ui">Start</span>.</li>
   </ul>
@@ -365,6 +371,7 @@
         <li>Sporene og rutene ligger mappe for mappe, som stedene. Mappene er felles for steder, spor og ruter. Trykk på et spor for å vise det i kartet, og <span class="ui">Skjul i kartet</span> for å fjerne det. Hold fingeren på et spor og velg <span class="ui">Lagre som rute</span> for å gå turen igjen.</li>
         <li>Trykk på delingsknappen, <span class="ui">Del som GPX</span>, for å sende sporet som en GPX-fil på e-post, til Filer eller til en annen app.</li>
         <li>Sveip mot venstre for å redigere eller slette et spor eller en rute. Ruter du har laget i Varde, åpner du igjen med navigasjonspilen. Se kapittel 8.</li>
+        <li>Sveip mot høyre, eller hold fingeren på sporet, og velg <span class="ui">Gjør klar for tur</span> for å laste ned kartet langs det. Se kapittel 11.</li>
       </ul>
       <h3>Ruter fra andre apper</h3>
       <p>Åpne en GPX-fil i Varde fra Filer, e-post eller AirDrop, eller trykk <span class="ui">Importer GPX-fil</span> (dokumentet med pluss). Sporet i filen legges blant <b>Ruter</b>, og veipunktene blir lagrede steder i en egen mappe. Sletter du ruten, slettes stedene som fulgte med.</p>
@@ -386,33 +393,105 @@
     <li>Sjekk område, antall kartfliser og lagringsplass, og trykk <span class="ui">Last ned</span>.</li>
   </ol>
 
-  <h3>Detaljnivå</h3>
-  <table>
-    <tr><th>Nivå</th><th>Passer til</th></tr>
-    <tr><td>Oversikt</td><td>Store områder, for å se hvor du er</td></tr>
-    <tr><td>Middels</td><td>Lange turer over flere dager</td></tr>
-    <tr><td>Detaljert</td><td>Vanlige turer, med stier og høydekurver</td></tr>
-    <tr><td>Svært detaljert</td><td>Mindre områder med mange detaljer</td></tr>
-    <tr><td>Alle detaljer</td><td>Små områder, for de fineste detaljene</td></tr>
-  </table>
-  <p>Jo mer detaljer, desto mer plass tar kartet. Er området for stort for detaljnivået, får du beskjed om å zoome inn eller velge et lavere nivå.</p>
+  <p><span class="ui">Detaljnivå</span> går fra <i>Oversikt</i> for store områder til <i>Alle detaljer</i> for små. Jo mer detaljer, desto mer plass tar kartet. Er området for stort, får du beskjed om å zoome inn eller velge et lavere nivå.</p>
 
+  <h3>Gjør klar for tur</h3>
+      <p>Skal du gå et spor eller en rute, kan du laste ned bare et belte langs den. Det tar mye mindre plass enn hele området rundt.</p>
+      <ol class="steps">
+        <li>I Mine turer: sveip mot høyre på sporet eller ruten, eller hold fingeren på den, og velg <span class="ui">Gjør klar for tur</span>.</li>
+        <li>Velg kartlag, detaljnivå og <span class="ui">Bredde langs ruten</span>, fra 500 m til 5 km til hver side. Turruter og sikt er med som standard.</li>
+        <li>Trykk <span class="ui">Last ned</span>. Værmeldingen for start, midtveis og mål lagres også.</li>
+      </ol>
+      <p>Nedlastingen vises under <span class="ui">Kart uten nett</span>, merket «langs ruten».</p>
   <h3>Godt å vite</h3>
   <ul>
     <li>Nedlastingen fortsetter når du lukker innstillingene, men stopper hvis appen ligger lenge i bakgrunnen. Den kan da fortsettes.</li>
     <li>Områder du har sett i kartet, lagres også, men bare så langt inn som du har zoomet.</li>
     <li>Under <b>Nedlastede områder</b> ser du hva du har lastet ned og hvor mye plass det tar. Sveip mot venstre for å slette et område.</li>
     <li>Områder lastet ned uten sikt får knappen <span class="ui">Legg til sikt</span> i listen.</li>
-    <li>Uten nett virker ikke søk, vær, snø, skredvarsel eller ny reiseplanlegging. Kartet, posisjonen og sporopptaket virker, og sikt og sikteskive i områder lastet ned med sikt.</li>
+    <li>Uten nett virker ikke søk, snø, skredvarsel eller ny reiseplanlegging. Kartet, posisjonen, sporopptaket, nødposisjonen og den siste værmeldingen virker, og sikt og sikteskive i områder lastet ned med sikt.</li>
   </ul>
   <div class="tip"><b>Tips</b>Last ned kartet hjemme på wifi kvelden før turen. Prøv gjerne flymodus etterpå for å se at kartet vises.</div>
 </section>
 
 <!-- 12 -->
+<section class="sheet chapter" id="skred">
+  <div class="chapter-head"><div class="num">12</div><h2>Snøskredterreng</h2><div class="tag">Bratt terreng</div></div>
+  <div class="with-shot">
+    <div>
+      <p class="lead">Varde viser hvor terrenget er bratt nok til at snøskred kan løsne, og hvor skredene kan nå ned, med kart fra NVE.</p>
+      <h3>Kartlagene</h3>
+      <p>Åpne <span class="ui">Kart og visninger</span> og slå på under <b>Snøskred</b>:</p>
+      <table>
+        <tr><th>Lag</th><th>Viser</th></tr>
+        <tr><td>Bratt terreng</td><td>Helninger over 27°: grønt 27–30°, så gult, oransje og rødt, og mørkerødt over 45°</td></tr>
+        <tr><td>Utløpsområder</td><td>I rosa: der snøskred kan løsne og nå ned</td></tr>
+      </table>
+      <p>Lagene vises når du zoomer inn, og lagres som kartet, så de vises uten nett der du har vært.</p>
+      <h3>Advarsel langs ruten</h3>
+      <p>Fra oktober til juni sjekker Varde turer til fots og på sykkel. Går ruten i terreng brattere enn 30° eller i utløpsområder, vises en oransje advarsel i ruteplanleggeren og stegene for reisen, for eksempel <i>Ruten går 1,1 km i terreng brattere enn 30° og 3,9 km der snøskred kan løsne eller nå ned. Snøskredfaregrad i dag: 2 i Jotunheimen.</i></p>
+    </div>
+    <figure><div class="phone"><img src="../assets/screens/avalanche.jpg" alt=""></div><figcaption>Bratt terreng ved Besseggen</figcaption></figure>
+  </div>
+  <div class="warn"><b>Kartene viser terrenget, ikke faren</b>Bratthet og utløpsområder er beregnet fra terrengmodellen, uten snødekke, vind og skog. Sjekk alltid skredvarselet på varsom.no før turen, og vurder forholdene der du er.</div>
+</section>
+
+<!-- 13 -->
+<section class="sheet chapter" id="sikkerhet">
+  <div class="chapter-head"><div class="num">13</div><h2>Sikkerhet</h2><div class="tag">Nødposisjon og turplan</div></div>
+  <div class="with-shot">
+    <div>
+      <p class="lead">Trykk <span class="ui">Sikkerhet</span> (SOS nederst i knapperaden) for posisjonen din i stor skrift, og for å legge igjen en turplan hos noen hjemme.</p>
+      <h3>Nødposisjon</h3>
+      <p>Øverst står posisjonen i grader og minutter, store nok til å leses opp for 112 eller redningstjenesten. Under står den i UTM og desimalgrader, med høyden, nøyaktigheten og når den ble målt. Posisjonen virker uten nett.</p>
+      <ul>
+        <li><span class="ui">Ring 112</span> ringer nødnummeret. 112 kan nås via andre mobilnett enn ditt eget.</li>
+        <li><span class="ui">Del posisjon</span> sender posisjonen med en kartlenke i en melding eller på e-post.</li>
+      </ul>
+      <h3>Turplan</h3>
+      <ol class="steps">
+        <li>Skriv <span class="ui">Hvor går turen?</span>, og velg <span class="ui">Hjemme senest</span>.</li>
+        <li>Fyll inn <b>Kontakt</b>: navn og mobilnummer. Kontakten huskes til neste gang.</li>
+        <li>Trykk <span class="ui">Start turplan og send til kontakten</span>. Meldinger åpnes med turplanen klar til å sendes.</li>
+      </ol>
+    </div>
+    <figure><div class="phone"><img src="../assets/screens/safety.jpg" alt=""></div><figcaption>Nødposisjon og turplan</figcaption></figure>
+  </div>
+  <h3>Mens turplanen pågår</h3>
+  <ul>
+    <li>En halvtime før fristen får du varselet <i>Snart hjemme?</i>. Tar turen lenger tid, trykker du <span class="ui">Forleng med en time</span> i Sikkerhet.</li>
+    <li>Når tiden er ute, kommer <i>Er du trygt hjemme?</i> med knappene <span class="ui">Jeg er hjemme</span> og <span class="ui">Varsle kontakten</span>. Den siste åpner en ferdig melding med siste posisjon. En halvtime senere kommer en påminnelse.</li>
+    <li>Knappen i kartet har en prikk mens turplanen pågår, oransje når tiden er ute.</li>
+  </ul>
+  <div class="info"><b>Du sender selv</b>Varde har ingen server og kan ikke sende meldinger på egen hånd. Kontakten får turplanen og varselet bare når du trykker send.</div>
+</section>
+
+<!-- 14 -->
+<section class="sheet chapter" id="klokke">
+  <div class="chapter-head"><div class="num">14</div><h2>Apple Watch, låseskjerm og CarPlay</h2><div class="tag">Uten å ta fram telefonen</div></div>
+  <p class="lead">Mens du tar opp et spor eller følger en rute, vises det viktigste der du trenger det.</p>
+  <div class="device-row">
+    <div class="phone"><img src="../assets/screens/liveactivity.jpg" alt=""></div>
+    <div class="watch"><img src="../assets/screens/watch-guidance.png" alt=""></div>
+    <div class="watch"><img src="../assets/screens/watch-recording.png" alt=""></div>
+  </div>
+  <h3>Låseskjerm og Dynamic Island</h3>
+  <p>Under veiledning ser du neste instruksjon med pil, avstanden dit, hvor langt det er igjen og når du er fremme. Under sporopptak ser du tiden og distansen. Du trenger ikke låse opp telefonen.</p>
+  <h3>Apple Watch</h3>
+  <ul>
+    <li>Åpne Varde på klokka. Følger du en rute, peker pila dit ruten går, etter klokkas kompass. Under står neste instruksjon, avstanden dit, hvor langt det er igjen og når du er fremme.</li>
+    <li>Klokka vibrerer ved ny instruksjon, like før svingen, når du kommer utenfor ruten, når du er tilbake på den, og når du er fremme. Vibrasjonene kommer mens Varde er åpen på klokka.</li>
+    <li>Uten veiledning kan du <span class="ui">Ta opp spor</span> og <span class="ui">Stopp og lagre</span> fra klokka. Opptaket skjer på telefonen.</li>
+  </ul>
+  <h3>CarPlay</h3>
+  <p>Kobler du telefonen til bilen, vises kartet og veiledningen med opplesning på bilens skjerm, med samme reise som på telefonen.</p>
+</section>
+
+<!-- 15 -->
 <section class="sheet chapter" id="personvern">
-  <div class="chapter-head"><div class="num">12</div><h2>Personvern, kilder og sikkerhet</h2><div class="tag">Om Varde</div></div>
+  <div class="chapter-head"><div class="num">15</div><h2>Personvern, kilder og sikkerhet</h2><div class="tag">Om Varde</div></div>
   <h3>Personvern</h3>
-  <p>Varde har ingen egen server, konto, sporing eller reklame. Koordinater sendes bare til tjenestene under når det trengs, for eksempel for å hente terrenghøyden der du står eller planlegge en reise. Spor du tar opp, lagres bare på enheten.</p>
+  <p>Varde har ingen egen server, konto, sporing eller reklame. Koordinater sendes bare til tjenestene under når det trengs, for eksempel for å hente terrenghøyden der du står eller planlegge en reise. Spor du tar opp og turplanen din lagres bare på enheten.</p>
 
   <h3>Kart og data</h3>
   <table>
@@ -421,7 +500,7 @@
     <tr><td>Apple</td><td>Kart, flyfoto, stedssøk og veibeskrivelse for bil, gange og sykkel</td></tr>
     <tr><td>Entur</td><td>Kollektivreiser, holdeplasser og sanntidsavganger</td></tr>
     <tr><td>Meteorologisk institutt</td><td>Værvarsel</td></tr>
-    <tr><td>NVE / Varsom</td><td>Snøskredvarsel</td></tr>
+    <tr><td>NVE / Varsom</td><td>Snøskredvarsel, bratthetskart og aktsomhetskart for snøskred</td></tr>
     <tr><td>seNorge / NVE</td><td>Snødybde, nysnø siste døgn og skiføre</td></tr>
     <tr><td>OpenStreetMap</td><td>Senger og nettsider for hytter, © OpenStreetMap-bidragsytere (ODbL)</td></tr>
   </table>
@@ -433,7 +512,7 @@
     <li>Lad telefonen før turen, og ta gjerne med en batteribank. GPS og skjerm bruker strøm.</li>
     <li>Last ned kart for området før du drar (kapittel 11).</li>
     <li>Sjekk snøskredvarselet på varsom.no og værmeldingen før du går ut i skredterreng.</li>
-    <li>Si fra hvor du går, og når du regner med å være tilbake.</li>
+    <li>Si fra hvor du går, og når du regner med å være tilbake. Bruk gjerne turplanen (kapittel 13).</li>
   </ul>
 </section>
 

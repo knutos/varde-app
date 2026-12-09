@@ -133,3 +133,14 @@ td:first-child { font-weight: 650; color: var(--deep); white-space: nowrap; }
   .sheet { padding: 20mm 18mm; }
   .chapter, .toc, .back { break-before: auto; }
 }
+
+/* Klokkeramme og bilskjerm */
+.watch { border-radius: 9mm; padding: 2.4mm; background: linear-gradient(145deg, #4a4f55, #15181c); }
+.watch img { display: block; width: 100%; }
+.carplay { border-radius: 4mm; padding: 1.6mm; background: linear-gradient(145deg, #2b3138, #0d1014); }
+.carplay img { display: block; width: 100%; border-radius: 2.6mm; }
+.device-row { display: flex; gap: 6mm; align-items: center; justify-content: center; margin: 4mm 0; break-inside: avoid; }
+.device-row .watch { width: 40mm; flex: none; }
+.device-row .phone { width: 40mm; flex: none; }
+.device-row .carplay { width: 96mm; flex: none; }
+@media screen { .watch, .carplay { box-shadow: 0 3mm 8mm -2mm rgba(0, 0, 0, 0.35); } }
