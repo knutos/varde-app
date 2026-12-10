@@ -58,7 +58,7 @@
       <h3>Skjermbildet</h3>
       <ul>
         <li><b>Søkefeltet</b> øverst: søk etter steder, adresser og koordinater.</li>
-        <li><b>Knapperaden</b> til høyre: kartvalg, følgemodus, trådkors, nærmeste holdeplass, Mine turer og Sikkerhet (SOS), og under dem zoom inn og ut.</li>
+        <li><b>Knapperaden</b> til høyre: kartvalg, følgemodus, trådkors, nærmeste holdeplass, Mine turer og Sikkerhet (den røde trekanten), og under dem zoom inn og ut.</li>
         <li><b>Panelet</b> nederst, like bredt som søkefeltet: fart, høyde over havet, nøyaktigheten på posisjonen og koordinatene der du står. Det vises når kartet følger deg (blå pil) eller trådkorset er på. Knappen <span class="ui">Vis info for posisjonen din</span> åpner et infokort for stedet du står.</li>
       </ul>
       <p>Du flytter kartet med én finger, zoomer ved å klype og roterer med to fingre.</p>
@@ -75,7 +75,7 @@
     <div class="control"><div class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M12 9v6M9 12h6"/></svg></div><div><b>Trådkors</b>Viser et trådkors midt i kartet med koordinater og høyde for punktet under. Flytt kartet for å flytte trådkorset.</div></div>
     <div class="control"><div class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="6" y="3" width="12" height="14" rx="3"/><path d="M6 11h12M9 21l1.5-4M15 21l-1.5-4"/></svg></div><div><b>Nærmeste holdeplass</b>Finner holdeplassen det er kortest å gå til, med gangvei og avganger.</div></div>
     <div class="control"><div class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5" fill="currentColor"/></svg></div><div><b>Mine turer</b>Ta opp spor, og se sporene, rutene og stedene dine. En rød prikk viser at et spor tas opp.</div></div>
-    <div class="control"><div class="k" style="font-size:7pt;font-weight:800">SOS</div><div><b>Sikkerhet</b>Nødposisjon til å lese opp for 112, og turplan. En prikk viser at en turplan pågår. Se kapittel 13.</div></div>
+    <div class="control"><div class="k"><svg viewBox="0 0 24 24" fill="none" stroke="#ff5a4f" stroke-width="2.6" stroke-linejoin="round"><path d="M12 4 21 19.5H3z"/></svg></div><div><b>Sikkerhet</b>Nødposisjon til å lese opp for 112, og turplan. En prikk viser at en turplan pågår. Se kapittel 13.</div></div>
   </div>
 </section>
 
@@ -207,7 +207,7 @@
   <div class="chapter-head"><div class="num">5</div><h2>Siktanalyse</h2><div class="tag">Hva kan du se herfra?</div></div>
   <div class="with-shot">
     <div>
-      <p class="lead">Siktanalysen viser hvilke deler av terrenget du kan se fra et punkt. Det synlige området farges oransje i kartet.</p>
+      <p class="lead">Siktanalysen viser hvilke deler av terrenget du kan se fra et punkt. Det synlige området farges rødlilla i kartet.</p>
       <ol class="steps">
         <li>Hold fingeren på punktet du vil se fra, eller søk det opp.</li>
         <li>Trykk <span class="ui">Sikt</span> i infokortet.</li>
@@ -359,7 +359,7 @@
   <div class="chapter-head"><div class="num">10</div><h2>Mine turer</h2><div class="tag">Spor, ruter og steder</div></div>
   <div class="with-shot">
     <div>
-      <p class="lead">Trykk <span class="ui">Mine turer</span> (turgåeren nederst i knapperaden). Her ligger <b>Spor</b> du har tatt opp, <b>Ruter</b> du skal gå og <b>Steder</b> du har lagret.</p>
+      <p class="lead">Trykk <span class="ui">Mine turer</span> (turgåeren i knapperaden, rett over den røde trekanten). Her ligger <b>Spor</b> du har tatt opp, <b>Ruter</b> du skal gå og <b>Steder</b> du har lagret.</p>
       <h3>Ta opp en tur</h3>
       <ol class="steps">
         <li>Trykk <span class="ui">Ta opp spor</span>. En rød prikk på knappen viser at sporet tas opp.</li>
@@ -424,8 +424,8 @@
       <p>Åpne <span class="ui">Kart og visninger</span> og slå på under <b>Snøskred</b>:</p>
       <table>
         <tr><th>Lag</th><th>Viser</th></tr>
-        <tr><td>Bratt terreng</td><td>Helninger over 27°: grønt 27–30°, så gult, oransje og rødt, og mørkerødt over 45°</td></tr>
-        <tr><td>Utløpsområder</td><td>I rosa: der snøskred kan løsne og nå ned</td></tr>
+        <tr><td>Bratt terreng</td><td>Helninger over 27°, i fiolett: lys lavendel for 27–30°, mørkere jo brattere det er, og mørk fiolett over 50°</td></tr>
+        <tr><td>Utløpsområder</td><td>En svak rød flate med rød kant: der snøskred kan løsne og nå ned</td></tr>
       </table>
       <p>Lagene vises når du zoomer inn, og lagres som kartet, så de vises uten nett der du har vært.</p>
       <h3>Advarsel langs ruten</h3>
@@ -441,7 +441,7 @@
   <div class="chapter-head"><div class="num">13</div><h2>Sikkerhet</h2><div class="tag">Nødposisjon og turplan</div></div>
   <div class="with-shot">
     <div>
-      <p class="lead">Trykk <span class="ui">Sikkerhet</span> (SOS nederst i knapperaden) for posisjonen din i stor skrift, og for å legge igjen en turplan hos noen hjemme.</p>
+      <p class="lead">Trykk <span class="ui">Sikkerhet</span> (den røde trekanten nederst i knapperaden) for posisjonen din i stor skrift, og for å legge igjen en turplan hos noen hjemme.</p>
       <h3>Nødposisjon</h3>
       <p>Øverst står posisjonen i grader og minutter, store nok til å leses opp for 112 eller redningstjenesten. Under står den i UTM og desimalgrader, med høyden, nøyaktigheten og når den ble målt. Posisjonen virker uten nett.</p>
       <ul>
