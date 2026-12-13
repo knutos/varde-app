@@ -41,6 +41,7 @@
     <li><a href="#skred">Snøskredterreng</a><span>Bratt terreng og utløpsområder</span></li>
     <li><a href="#sikkerhet">Sikkerhet</a><span>Nødposisjon og turplan</span></li>
     <li><a href="#klokke">Apple Watch, låseskjerm og CarPlay</a><span>Følg turen uten å ta fram telefonen</span></li>
+    <li><a href="#pluss">Varde Pluss</a><span>Gratis og engangskjøpet</span></li>
     <li><a href="#personvern">Personvern, kilder og sikkerhet</a><span>Hva skjer med dataene dine</span></li>
   </ol>
   <div class="intro-box">
@@ -91,9 +92,6 @@
         <tr><td>Apple Kart</td><td>Byer, veier og steder i hele verden</td></tr>
         <tr><td>Topografisk</td><td>Tur i Norge: høydekurver, stier, myr, skog og terrengskygge</td></tr>
         <tr><td>Gråtone</td><td>Topografisk kart i grått, så det du legger oppå, synes godt</td></tr>
-        <tr><td>Nytt topografisk (beta)</td><td>Kartverkets nye topografiske kart, som også dekker Svalbard og Jan Mayen</td></tr>
-        <tr><td>Ny gråtone (beta)</td><td>Det nye topografiske kartet i grått</td></tr>
-        <tr><td>Nytt forenklet (beta)</td><td>Et enklere kart med færre detaljer</td></tr>
         <tr><td>Toporaster</td><td>Kartverkets klassiske papirkartstil</td></tr>
         <tr><td>Sjøkart</td><td>Båt og kyst: dybder, skjær og merker</td></tr>
         <tr><td>Flyfoto</td><td>Se terrenget, skogen og bebyggelsen som det er</td></tr>
@@ -102,6 +100,8 @@
       <p>Kartverkets kart dekker Norge. Utenfor Norge vises Apples kart og flyfoto.</p>
       <h3>Demp kartet</h3>
       <p>Med glidebryteren <span class="ui">Demp kartet</span> blir grunnkartet blekere, så turruter, hytter, sikt og ruter kommer tydeligere fram.</p>
+      <h3>Kartstørrelse</h3>
+      <p>Med glidebryteren <span class="ui">Kartstørrelse</span> gjør du tekst og symboler i grunnkartet mindre eller større, fra halv til dobbel størrelse. Turruter, hytter og andre lag oppå beholder sin størrelse.</p>
       <div class="tip"><b>Tips</b>Velg flyfoto og demp kartet litt når du planlegger en tur utenfor sti. Da ser du både terrenget og turrutene tydelig.</div>
     </div>
     <figure><div class="phone"><img src="../assets/screens/settings.jpg" alt=""></div><figcaption>Kart og visninger</figcaption></figure>
@@ -294,7 +294,7 @@
       <h3>Veiledning underveis</h3>
       <ol class="steps">
         <li>Velg et alternativ, og trykk <span class="ui">Start</span>. Veiledningen kan bare starte når reisen går fra der du står.</li>
-        <li>Kartet følger deg med kurs opp, og neste instruksjon vises øverst med avstanden dit. Skjermen holder seg på så lenge veiledningen pågår. Med CarPlay også på bilens skjerm og høyttalere, se kapittel 14.</li>
+        <li>Kartet følger deg med kurs opp, og neste instruksjon vises øverst med avstanden dit. Skjermen holder seg på så lenge veiledningen pågår. Trykker du på noe i kartet underveis, følger kartet deg igjen når du lukker kortet. Med CarPlay også på bilens skjerm og høyttalere, se kapittel 14.</li>
         <li>Varde leser instruksjonene høyt når du nærmer deg svingen, tidligere jo fortere du farer. Trykk på høyttalerknappen for å slå <span class="ui">Opplesning</span> av eller på.</li>
         <li>Kommer du <b>utenfor ruten</b>, beregner Varde en ny rute. Uten nett får du beskjed om å gå tilbake til ruten.</li>
         <li>Når du er fremme, avsluttes veiledningen av seg selv etter 20 sekunder. Vil du stoppe før, trykker du <span class="ui">Avslutt veiledning</span>.</li>
@@ -371,7 +371,7 @@
       </ol>
       <h3>Lagrede spor</h3>
       <ul>
-        <li>Sporene og rutene ligger mappe for mappe, som stedene. Mappene er felles for steder, spor og ruter. Trykk på et spor for å vise det i kartet, og <span class="ui">Skjul i kartet</span> for å fjerne det. Hold fingeren på et spor og velg <span class="ui">Lagre som rute</span> for å gå turen igjen.</li>
+        <li>Sporene og rutene ligger mappe for mappe, som stedene. Mappene er felles for steder, spor og ruter. Trykk på et spor for å vise det i kartet. Et kort viser avstand, tid, snittfart, tid i bevegelse, pauser, stigning, fall og høyeste punkt, med <span class="ui">Høydeprofil</span>. For ruter viser kortet beregnet gangtid. Trykk <span class="ui">Skjul i kartet</span> eller krysset i kortet for å fjerne det. Hold fingeren på et spor og velg <span class="ui">Lagre som rute</span> for å gå turen igjen.</li>
         <li>Trykk på delingsknappen, <span class="ui">Del som GPX</span>, for å sende sporet som en GPX-fil på e-post, til Filer eller til en annen app.</li>
         <li>Sveip mot venstre for å redigere eller slette et spor eller en rute. Ruter du har laget i Varde, åpner du igjen med navigasjonspilen. Se kapittel 8.</li>
         <li>Sveip mot høyre, eller hold fingeren på sporet, og velg <span class="ui">Gjør klar for tur</span> for å laste ned kartet langs det. Se kapittel 11.</li>
@@ -493,8 +493,39 @@
 </section>
 
 <!-- 15 -->
+<section class="sheet chapter" id="pluss">
+  <div class="chapter-head"><div class="num">15</div><h2>Varde Pluss</h2><div class="tag">Ett kjøp, ingen abonnement</div></div>
+  <div class="with-shot">
+    <div>
+      <p class="lead">Varde er gratis å laste ned og bruke. Varde Pluss er ett engangskjøp som låser opp verktøyene for å planlegge og gjennomføre turen. Det er ikke et abonnement.</p>
+      <h3>Dette gir Pluss</h3>
+      <table>
+        <tr><th>Funksjon</th><th style="white-space:nowrap">Gratis før kjøp</th></tr>
+        <tr><td>Siktanalyse (kapittel 5)</td><td style="white-space:nowrap">3 analyser</td></tr>
+        <tr><td>Sikteskive (kapittel 6)</td><td style="white-space:nowrap">3 ganger</td></tr>
+        <tr><td>Kart uten nett: last ned området og Gjør klar for tur (kapittel 11)</td><td style="white-space:nowrap">1 område</td></tr>
+        <tr><td>Veiledning med opplesning, kompass, låseskjerm, Apple Watch og CarPlay (kapittel 7 og 14)</td><td style="white-space:nowrap">2 turer</td></tr>
+        <tr><td>Ruter innom flere steder (kapittel 8)</td><td style="white-space:nowrap">1 rute</td></tr>
+      </table>
+      <h3>Alltid gratis</h3>
+      <p>Kartene, søk, informasjon om et punkt, turruter og hytter, veibeskrivelse til et sted, kollektivtrafikk, sporopptak og Mine turer, kart du har sett, snøskredterreng og alt i kapittel 13 om sikkerhet. Under veiledning varsler Varde om skredterreng uansett.</p>
+      <h3>Prøv før du kjøper</h3>
+      <p>Hver Pluss-funksjon kan brukes noen ganger gratis. Øverst i kartet står hvor mange ganger du har igjen, for eksempel <i>Siktanalyse: 2 av 3 gratis igjen</i>. Trykk på linjen for å lese om Pluss. De gratis gangene telles på telefonen og nullstilles ikke.</p>
+    </div>
+    <figure><div class="phone"><img src="../assets/screens/settings.jpg" alt=""></div><figcaption>Varde Pluss øverst i Kart og visninger</figcaption></figure>
+  </div>
+  <h3>Kjøp og gjenopprett</h3>
+  <ol class="steps">
+    <li>Når de gratis gangene er brukt opp, åpnes <span class="ui">Varde Pluss</span> når du prøver funksjonen. Du finner den også øverst i <span class="ui">Kart og visninger</span>.</li>
+    <li>Trykk <span class="ui">Lås opp for …</span> med prisen, og bekreft med Apple-kontoen din. <span class="ui">Ikke nå</span> lukker skjermen.</li>
+    <li>Har du kjøpt Pluss før, for eksempel på en annen telefon, trykker du <span class="ui">Gjenopprett kjøp</span>.</li>
+  </ol>
+  <div class="info"><b>Godt å vite</b>Kjøpet deles med familien din og gjelder på alle enhetene dine. Pluss virker også uten nett, og Apple Watch og CarPlay følger telefonen. Kjøpsskjermen kommer aldri midt i en veiledning eller et opptak.</div>
+</section>
+
+<!-- 16 -->
 <section class="sheet chapter" id="personvern">
-  <div class="chapter-head"><div class="num">15</div><h2>Personvern, kilder og sikkerhet</h2><div class="tag">Om Varde</div></div>
+  <div class="chapter-head"><div class="num">16</div><h2>Personvern, kilder og sikkerhet</h2><div class="tag">Om Varde</div></div>
   <h3>Personvern</h3>
   <p>Varde har ingen egen server, konto, sporing eller reklame. Koordinater sendes bare til tjenestene under når det trengs, for eksempel for å hente terrenghøyden der du står eller planlegge en reise. Spor du tar opp og turplanen din lagres bare på enheten.</p>
 
