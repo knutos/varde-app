@@ -33,7 +33,7 @@
     <li><a href="#punkt">Informasjon om et punkt</a><span>Høyde, vær, snø, skred og tidevann</span></li>
     <li><a href="#sikt">Siktanalyse</a><span>Hva kan du se herfra?</span></li>
     <li><a href="#sikteskive">Sikteskive</a><span>Retningen til topper, vann og steder</span></li>
-    <li><a href="#reise">Reiseplanlegging og veiledning</a><span>Kollektivt, bil, til fots og sykkel</span></li>
+    <li><a href="#reise">Reiseplanlegging og veiledning</a><span>Kollektivt, bil, til fots, sykkel og ski</span></li>
     <li><a href="#rute">Ruter innom flere steder</a><span>Planlegg, lagre og følg en rute</span></li>
     <li><a href="#kollektiv">Kollektivtrafikk</a><span>Holdeplasser og sanntidsavganger</span></li>
     <li><a href="#spor">Mine turer</a><span>Spor, ruter og lagrede steder</span></li>
@@ -113,13 +113,13 @@
       <p>Slå på <span class="ui">Hytter</span> under <b>Tur</b>. DNT-hytter vises i rødt og andre hytter i blått, med de samme symbolene som på ut.no. Hyttene vises når du zoomer inn.</p>
       <p>Trykk på en hytte for å se om den er betjent, selvbetjent eller ubetjent, antall senger, om den har DNT-nøkkel, og hyttas nettside, eller <span class="ui">Mer på ut.no</span> når den mangler.</p>
       <h3>Turruter</h3>
-      <p>Slå på <span class="ui">Turruter</span> for merkede fotruter og sykkelruter fra Turrutebasen. Trykk på en rute, så utheves den, og kortet viser navnet, merkingen, graderingen, hvem som holder den ved like og <span class="ui">Mer på ut.no</span>.</p>
-      <p>Trykk på ruta i kortet. Da vises den alene som én strekning, uten sidegreiner og biter langt unna, med lengde, stigning, fall, gangtid og <span class="ui">Høydeprofil</span>. Har ruta et fra–til-navn, går strekningen mellom stedene i navnet, for eksempel fra Bessheim til Glitterheim for «Bessheim-Glitterheim». <span class="ui">Snu</span> viser ruta og navnet motsatt vei. For fotruter spiller <span class="ui">Spill av</span> turen av i farten fra gangtiden, og <span class="ui">Naviger</span> gir veiledning langs ruta til enden.</p>
-      <div class="info"><b>Ikke bedre enn dataene</b>Kommuner, turlag og foreninger legger inn rutene i Turrutebasen. Navn, nummer og gradering kan mangle eller være feil, ruter kan være delt i biter eller ha sidegreiner, og retningen står ikke i dataene. Varde velger én strekning, men ikke alltid den du tenker på. Følg merkingen i terrenget, og sjekk gjerne rutebeskrivelsen på ut.no.</div>
+      <p>Slå på <span class="ui">Turruter</span> for merkede fotruter og sykkelruter fra Turrutebasen, og <span class="ui">Kvistede skiløyper</span> for DNTs kvistede vinterruter i blått. Trykk på en rute, så utheves den, og kortet viser navnet, merkingen, graderingen, hvem som holder den ved like og <span class="ui">Mer på ut.no</span>.</p>
+      <p>Trykk på ruta i kortet. Da vises den alene som én strekning, uten sidegreiner og biter langt unna, med lengde, stigning, fall, gangtid og <span class="ui">Høydeprofil</span>. Har ruta et fra–til-navn, går strekningen mellom stedene i navnet. <span class="ui">Snu</span> viser ruta og navnet motsatt vei. For fotruter og kvistede skiløyper spiller <span class="ui">Spill av</span> turen av i farten fra gangtiden, og <span class="ui">Naviger</span> gir veiledning langs ruta til enden.</p>
+      <div class="info"><b>Ikke bedre enn dataene</b>Kommuner, turlag og foreninger legger inn rutene i Turrutebasen. Navn, nummer og gradering kan mangle eller være feil, ruter kan være delt i biter eller ha sidegreiner, og retningen står ikke i dataene. Varde velger én strekning, men ikke alltid den du tenker på. Følg merkingen i terrenget.</div>
       <h3>Eiendomsgrenser</h3>
       <p>Slå på <span class="ui">Eiendomsgrenser</span> under <b>Eiendom</b> for grensene fra Matrikkelen når du zoomer inn, med gårds- og bruksnummer helt inne.</p>
       <h3>Andre lag</h3>
-      <p><span class="ui">Bratt terreng</span> og <span class="ui">Utløpsområder</span> under <b>Snøskred</b> viser bratthetskartet og utløpsområdene fra NVE (kapittel 12), og <span class="ui">Holdeplasser</span> under <b>Kollektivtrafikk</b> viser holdeplassene når du zoomer inn (kapittel 9). <span class="ui">Lagrede steder</span>, <span class="ui">Ruter</span> og <span class="ui">Spor</span> viser alt du har lagret. Det du velger i søket eller i Mine turer, vises uansett.</p>
+      <p><span class="ui">Bratt terreng</span> og <span class="ui">Utløpsområder</span> under <b>Snøskred</b> viser bratthetskartet og utløpsområdene fra NVE (kapittel 12), og <span class="ui">Holdeplasser</span> under <b>Kollektivtrafikk</b> viser holdeplassene når du zoomer inn (kapittel 9). <span class="ui">Lagrede steder</span>, <span class="ui">Ruter</span> og <span class="ui">Spor</span> viser det du har lagret.</p>
     </div>
     <figure><div class="phone"><img src="../assets/screens/aerial.jpg" alt=""></div><figcaption>Flyfoto med navn og turruter</figcaption></figure>
   </div>
@@ -272,16 +272,17 @@
     <div>
       <p class="lead">Trykk <span class="ui">Veibeskrivelse hit</span> i infokortet for et sted eller et punkt. Kortet <b>Til …</b> viser alternativene.</p>
       <h3>Reisemåte</h3>
-      <p>Velg <span class="ui">Kollektiv</span>, <span class="ui">Bil</span>, <span class="ui">Gå</span> eller <span class="ui">Sykkel</span>. Hvert alternativ viser reisetid, avstand og eventuelle bytter. Trykk på et alternativ for å se alle stegene.</p>
+      <p>Velg <span class="ui">Kollektiv</span>, <span class="ui">Bil</span>, <span class="ui">Gå</span>, <span class="ui">Sykkel</span> eller <span class="ui">Ski</span>. Hvert alternativ viser reisetid, avstand og eventuelle bytter. Trykk på et alternativ for å se alle stegene.</p>
       <ul>
         <li><b>Kollektiv</b> bruker Entur, med sanntid og bytter. Går ingen kollektivreise helt fram, vises reisen til nærmeste stopp, og så går du resten.</li>
         <li><b>Gå</b> og <b>Sykkel</b> følger stier og veier.</li>
         <li><b>Bil</b> kan ta med ferjer. Ventetid og avgangstider på ferjene er ikke regnet med.</li>
+        <li><b>Ski</b> går i terrenget, opptil 40 km i luftlinje, utenom terreng over 30° og unna utløpsområder, veier og hus, og følger DNTs kvistede løyper, vist stiplet. Ved omvei rundt utløpsområder vises den korteste veien prikket rødt. <span class="ui">Unngå vann</span> i <span class="ui">Kart og visninger</span> holder ruten unna innsjøer og elver.</li>
       </ul>
       <h3>Hvor reisen starter</h3>
       <p>Som standard starter reisen <span class="ui">Fra din posisjon</span>. Trykk på den for å <span class="ui">Velg hvor reisen starter</span>, og søk opp et annet sted.</p>
       <h3>Gangtid, høydemeter og dagslys</h3>
-      <p>Gangtiden regner med bakkene, og gangruter viser høydemeterne opp, for eksempel <i>↗ 346 m</i>. Velg <span class="ui">Gangtempo</span> i <span class="ui">Kart og visninger</span>: <span class="ui">Middels</span> treffer tidene på ut.no best, med korte pauser, <span class="ui">Høyt</span> er rask gange uten pauser. Rekker du ikke fram før det blir mørkt, står det i oransje. <span class="ui">Høydeprofil</span> viser ruten opp og ned.</p>
+      <p>Gangtiden regner med bakkene, og gangruter viser høydemeterne opp, for eksempel <i>↗ 346 m</i>. Velg <span class="ui">Gangtempo</span> i <span class="ui">Kart og visninger</span>: <span class="ui">Middels</span> treffer tidene på ut.no best, med korte pauser, <span class="ui">Høyt</span> er rask gange uten pauser. Rekker du ikke fram før det blir mørkt, står det i oransje. <span class="ui">Høydeprofil</span> viser ruten opp og ned, med brattheten i blåtoner målt over 500 m som på ut.no, og det bratteste stedet som et sort punkt.</p>
     </div>
     <figure><div class="phone"><img src="../assets/screens/walk.jpg" alt=""></div><figcaption>Gjendesheim–Memurubu til fots</figcaption></figure>
   </div>
@@ -318,14 +319,14 @@
   <ul>
     <li><b>Rekkefølge:</b> dra et stopp opp eller ned. Du kan også holde fingeren på stoppet og velge <span class="ui">Flytt opp</span> eller <span class="ui">Flytt ned</span>.</li>
     <li><b>Fjern:</b> sveip mot venstre på stoppet og trykk <span class="ui">Fjern</span>.</li>
-    <li><b>Reisemåte:</b> knappen ved hvert stopp velger hvordan du reiser dit: <span class="ui">Kollektiv</span>, <span class="ui">Bil</span>, <span class="ui">Gå</span> eller <span class="ui">Sykkel</span>. Reisemåten følger stedet når du endrer rekkefølgen.</li>
+    <li><b>Reisemåte:</b> knappen ved hvert stopp velger hvordan du reiser dit: <span class="ui">Kollektiv</span>, <span class="ui">Bil</span>, <span class="ui">Gå</span>, <span class="ui">Sykkel</span> eller <span class="ui">Ski</span>. Reisemåten følger stedet når du endrer rekkefølgen.</li>
     <li><b>Etappene:</b> trykk på et stopp for å se reisen dit steg for steg, med høydeprofil.</li>
   </ul>
   <p>Varde beregner etappene etter hverandre, så en kollektivreise går etter at du er framme med etappen før. Rutekortet viser samlet reisetid, lengde og når du er framme.</p>
   <div class="tip"><b>Raskere rekkefølge</b>Finnes det en rekkefølge der du er framme minst ett minutt tidligere, foreslår Varde den. Trykk <span class="ui">Bruk</span> for å bytte. Første stopp står fast, og ender ruten der den startet, står også det siste fast.</div>
   <h3>Lagre og følg ruten</h3>
   <ul>
-    <li><span class="ui">Lagre rute</span> gir ruten navn, notat og mappe, og legger den under <b>Ruter</b> i Mine turer. <span class="ui">Høydeprofil</span> viser hele ruten. Over <span class="ui">Start</span> står det når det blir mørkt, og om ruten går i skredterreng.</li>
+    <li>Ved siden av <span class="ui">Start</span> gir lagreknappen ruten navn, notat og mappe, og legger den under <b>Ruter</b> i Mine turer. Grafknappen viser høydeprofilen for hele ruten. Over knappene står det når det blir mørkt, og om ruten går i skredterreng. Kortet ruller når innholdet ikke får plass, og bare zoomknappene vises i kartet.</li>
     <li><span class="ui">Start</span> veileder deg stopp for stopp. Står du ikke ved første stopp, går veiledningen dit først. Øverst ser du hvilket stopp du er på vei til og hva som kommer etterpå. Når du er framme, fortsetter veiledningen til neste stopp, beregnet fra der du er. <span class="ui">Hopp over</span> går rett videre til neste stopp.</li>
     <li>En lagret rute åpner du igjen med navigasjonspilen ved ruten i Mine turer, <span class="ui">Åpne i ruteplanleggeren</span>. Trykk så <span class="ui">Start</span>.</li>
   </ul>

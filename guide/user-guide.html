@@ -33,7 +33,7 @@
     <li><a href="#point">Information about a point</a><span>Elevation, weather, snow, avalanches and tides</span></li>
     <li><a href="#viewshed">Viewshed analysis</a><span>What can you see from here?</span></li>
     <li><a href="#sighting">Sighting compass</a><span>The direction to summits, lakes and places</span></li>
-    <li><a href="#trip">Trip planning and guidance</a><span>Public transport, car, walking and cycling</span></li>
+    <li><a href="#trip">Trip planning and guidance</a><span>Public transport, car, walking, cycling and skiing</span></li>
     <li><a href="#route">Routes via several places</a><span>Plan, save and follow a route</span></li>
     <li><a href="#transit">Public transport</a><span>Stops and real-time departures</span></li>
     <li><a href="#tracks">My Trips</a><span>Tracks, routes and saved places</span></li>
@@ -112,8 +112,8 @@
       <p>Turn on <span class="ui">Cabins</span> under <b>Outdoors</b>. Norwegian Trekking Association (DNT) cabins are red and other cabins blue, with the same symbols as ut.no. Cabins appear when you zoom in.</p>
       <p>Tap a cabin to see whether it is staffed, self-service or no-service, how many beds it has, whether it is locked with the DNT key, and a link to the cabin's website. If it has none, or it no longer works, the card links to the cabin on ut.no with <span class="ui">More on ut.no</span>.</p>
       <h3>Trails</h3>
-      <p>Turn on <span class="ui">Trails</span> for marked hiking and cycling routes from the national trail database. Tap a route to highlight it in yellow. The card shows its name, marking, grading (easy, medium, demanding or expert), who maintains it, and <span class="ui">More on ut.no</span> when the route is there.</p>
-      <p>Tap the route in the card. It then shows alone as one stretch, without side branches or distant pieces, with length, climb, descent, walking time and <span class="ui">Elevation profile</span>. If the route has a from–to name, the stretch runs between the places in the name, such as from Bessheim to Glitterheim for “Bessheim-Glitterheim”. <span class="ui">Reverse</span> shows the route and its name the other way. For hiking routes, <span class="ui">Play</span> plays the hike at the pace of the walking time, and <span class="ui">Navigate</span> guides you along the route to its end.</p>
+      <p>Turn on <span class="ui">Trails</span> for marked hiking and cycling routes from the national trail database, and <span class="ui">Staked ski routes</span> for DNT&#39;s staked winter routes in blue. Tap a route to highlight it in yellow. The card shows its name, marking, grading (easy, medium, demanding or expert), who maintains it, and <span class="ui">More on ut.no</span> when the route is there.</p>
+      <p>Tap the route in the card. It then shows alone as one stretch, without side branches or distant pieces, with length, climb, descent, walking time and <span class="ui">Elevation profile</span>. If the route has a from–to name, the stretch runs between the places in the name, such as from Bessheim to Glitterheim for “Bessheim-Glitterheim”. <span class="ui">Reverse</span> shows the route and its name the other way. For hiking routes and staked ski routes, <span class="ui">Play</span> plays the hike at the pace of the walking time, and <span class="ui">Navigate</span> guides you along the route to its end. For ski routes, the time is for skiing.</p>
       <div class="info"><b>No better than the data</b>Trails come from the national trail database, entered by municipalities and hiking clubs. Names, route numbers and grading may be missing or wrong, routes may be split or branched, and direction is not recorded. Varde picks one stretch, but it is not always the one you have in mind. Length, walking time and profile are no better than the data. Follow the markings on the ground.</div>
       <h3>Property boundaries</h3>
       <p>Turn on <span class="ui">Property boundaries</span> under <b>Property</b> to see the boundaries between properties from the Norwegian cadastre (Matrikkelen). The boundaries appear when you zoom in, and zoomed all the way in, each property shows its cadastral number.</p>
@@ -271,16 +271,17 @@
     <div>
       <p class="lead">Tap <span class="ui">Directions here</span> on the info card for a place or a point. The <b>To …</b> card shows the alternatives.</p>
       <h3>Mode of travel</h3>
-      <p>Choose <span class="ui">Public transport</span>, <span class="ui">Car</span>, <span class="ui">Walk</span> or <span class="ui">Bicycle</span>. Tap an alternative to see every step.</p>
+      <p>Choose <span class="ui">Public transport</span>, <span class="ui">Car</span>, <span class="ui">Walk</span>, <span class="ui">Bicycle</span> or <span class="ui">Ski</span>. Tap an alternative to see every step.</p>
       <ul>
         <li><b>Public transport</b> uses Entur, with real-time data and changes. If no journey goes all the way, the trip goes to the nearest stop and you walk the rest.</li>
         <li><b>Walk</b> and <b>Bicycle</b> follow paths and roads.</li>
         <li><b>Car</b> can include ferries. Waiting times and ferry departures are not included.</li>
+        <li><b>Ski</b> finds a route through the terrain, up to 40 km in a straight line, avoiding terrain steeper than 30° and keeping as far as possible from runout zones, roads and buildings. It follows DNT's staked routes where they go the right way, shown dashed. If it makes a detour around runout zones, it says how much longer it takes, and the shortest way is dotted red. <span class="ui">Avoid water</span> in <span class="ui">Maps and views</span> keeps the route off lakes and rivers.</li>
       </ul>
       <h3>Where the trip starts</h3>
       <p>By default, the trip starts <span class="ui">From your location</span>. Tap it to <span class="ui">Choose where your trip starts</span>, and search for another place.</p>
       <h3>Walking time, climbing and daylight</h3>
-      <p>Walking times account for the hills, and walking routes show the climb, for example <i>↗ 346 m</i>. Choose a <span class="ui">Walking Pace</span> in <span class="ui">Maps and views</span>: <span class="ui">Medium</span> matches the times on ut.no best, including short breaks, while <span class="ui">Fast</span> is brisk walking without breaks. If you won't arrive before dark, it says so in orange. <span class="ui">Elevation profile</span> shows the climbs and descents.</p>
+      <p>Walking times account for the hills, and walking routes show the climb, for example <i>↗ 346 m</i>. Choose a <span class="ui">Walking Pace</span> in <span class="ui">Maps and views</span>: <span class="ui">Medium</span> matches the times on ut.no best, including short breaks, while <span class="ui">Fast</span> is brisk walking without breaks. If you won't arrive before dark, it says so in orange. <span class="ui">Elevation profile</span> shows the climbs and descents, with the steepness in shades of blue measured over 500 m as on ut.no, and the steepest place as a black dot.</p>
     </div>
     <figure><div class="phone"><img src="../assets/screens/walk.jpg" alt=""></div><figcaption>Gjendesheim–Memurubu on foot</figcaption></figure>
   </div>
@@ -317,14 +318,14 @@
   <ul>
     <li><b>Order:</b> drag a stop up or down. You can also touch and hold the stop and choose <span class="ui">Move Up</span> or <span class="ui">Move Down</span>.</li>
     <li><b>Remove:</b> swipe left on the stop and tap <span class="ui">Remove</span>.</li>
-    <li><b>Mode of travel:</b> the button next to each stop chooses how you get there: <span class="ui">Public transport</span>, <span class="ui">Car</span>, <span class="ui">Walk</span> or <span class="ui">Bicycle</span>. The mode stays with the place when you change the order.</li>
+    <li><b>Mode of travel:</b> the button next to each stop chooses how you get there: <span class="ui">Public transport</span>, <span class="ui">Car</span>, <span class="ui">Walk</span>, <span class="ui">Bicycle</span> or <span class="ui">Ski</span>. The mode stays with the place when you change the order.</li>
     <li><b>Legs:</b> tap a stop to see the journey there step by step, with an elevation profile.</li>
   </ul>
   <p>Varde calculates the legs one after the other, so a public transport journey departs after you have arrived on the leg before. The route card shows the total travel time, distance and when you arrive.</p>
   <div class="tip"><b>Faster order</b>If there is an order in which you arrive at least a minute earlier, Varde suggests it. Tap <span class="ui">Use</span> to switch. The first stop stays put, and if the route ends where it started, so does the last one.</div>
   <h3>Saving and following the route</h3>
   <ul>
-    <li><span class="ui">Save Route</span> gives the route a name, a note and a folder, and adds it to <b>Routes</b> in My Trips. <span class="ui">Elevation profile</span> shows the whole route. Above <span class="ui">Start</span> it says when it gets dark, and whether the route goes through avalanche terrain.</li>
+    <li>Next to <span class="ui">Start</span>, the save button gives the route a name, a note and a folder, and adds it to <b>Routes</b> in My Trips. The chart button shows the elevation profile for the whole route. Above the buttons it says when it gets dark, and whether the route goes through avalanche terrain. The card scrolls when the content doesn't fit, and only the zoom buttons show on the map.</li>
     <li><span class="ui">Start</span> guides you stop by stop. If you are not at the first stop, guidance takes you there first. At the top you see which stop you are heading for and what comes next. When you arrive, guidance carries on to the next stop, calculated from where you are. <span class="ui">Skip</span> goes straight on to the next stop.</li>
     <li>To open a saved route again, tap the navigation arrow next to the route in My Trips, <span class="ui">Open in Route Planner</span>. Then tap <span class="ui">Start</span>.</li>
   </ul>
