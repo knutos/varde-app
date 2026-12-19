@@ -15,7 +15,7 @@
 @page {
   size: A4;
   margin: 16mm 16mm 18mm;
-  @bottom-left { content: "Sikte"; font: 600 8.5pt -apple-system, "Helvetica Neue", Arial, sans-serif; color: #8aa0ab; }
+  @bottom-left { content: "AdMontes"; font: 600 8.5pt -apple-system, "Helvetica Neue", Arial, sans-serif; color: #8aa0ab; }
   @bottom-right { content: counter(page); font: 600 8.5pt -apple-system, "Helvetica Neue", Arial, sans-serif; color: #8aa0ab; }
 }
 @page cover { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
