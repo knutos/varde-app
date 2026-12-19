@@ -1,6 +1,6 @@
-# Varde – nettside
+# Sikte – nettside
 
-Nettsiden for kartappen Varde, publisert med GitHub Pages.
+Nettsiden for kartappen Sikte, publisert med GitHub Pages.
 
 - `index.html` – norsk forside
 - `en/index.html` – engelsk forside
