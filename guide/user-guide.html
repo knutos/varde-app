@@ -34,7 +34,7 @@
     <li><a href="#viewshed">Viewshed analysis</a><span>What can you see from here?</span></li>
     <li><a href="#sighting">Sighting compass</a><span>The direction to summits, lakes and places</span></li>
     <li><a href="#trip">Trip planning and guidance</a><span>Public transport, car, walking, cycling and skiing</span></li>
-    <li><a href="#route">Routes via several places</a><span>Plan, save and follow a route</span></li>
+    <li><a href="#route">Routes via several places</a><span>Plan, share, save and follow a route</span></li>
     <li><a href="#transit">Public transport</a><span>Stops and real-time departures</span></li>
     <li><a href="#tracks">My Trips</a><span>Tracks, routes and saved places</span></li>
     <li><a href="#offline">Offline maps</a><span>Download before you go</span></li>
@@ -327,12 +327,40 @@
   <div class="tip"><b>Faster order</b>If there is an order in which you arrive at least a minute earlier, AdMontes suggests it. Tap <span class="ui">Use</span> to switch. The first stop stays put, and if the route ends where it started, so does the last one.</div>
   <h3>Saving and following the route</h3>
   <ul>
-    <li>Next to <span class="ui">Start</span>, the save button gives the route a name, a note and a folder, and adds it to <b>Routes</b> in My Trips. The chart button shows the elevation profile for the whole route. Above the buttons it says when it gets dark, and whether the route goes through avalanche terrain. The card scrolls when the content doesn't fit, and only the zoom buttons show on the map.</li>
+    <li>Next to <span class="ui">Start</span>, the save button gives the route a name, a note and a folder, and adds it to <b>Routes</b> in My Trips. The chart button shows the elevation profile for the whole route, and the info button opens <span class="ui">About the route</span> (next page). Above the buttons it says when it gets dark, the weather along the route and whether the route goes through avalanche terrain. The card scrolls when the content doesn't fit, and only the zoom buttons show on the map.</li>
     <li><span class="ui">Start</span> guides you stop by stop. If you are not at the first stop, guidance takes you there first. At the top you see which stop you are heading for and what comes next. When you arrive, guidance carries on to the next stop, calculated from where you are. <span class="ui">Skip</span> goes straight on to the next stop.</li>
     <li>To open a saved route again, tap the navigation arrow next to the route in My Trips, <span class="ui">Open in Route Planner</span>. Then tap <span class="ui">Start</span>.</li>
-    <li>Routes and tracks shown on the map, and directions to a place, can also be opened in the route planner with the route button in the card. There you can add more places. If the track has no stops, its start and end become stops.</li>
+    <li>Routes and tracks shown on the map, and directions to a place, can also be opened in the route planner with the route button in the card. There you can add more places. If the track has no stops, its start and end become stops. For a round trip without stops, the button isn't shown.</li>
   </ul>
   <div class="info"><b>Good to know</b>When guidance ends, the route disappears from the map. Save it first if you want to use it again.</div>
+</section>
+
+<!-- 8, continued -->
+<section class="sheet chapter" id="about-route">
+  <div class="chapter-head"><div class="num">8</div><h2>About the route and sharing</h2><div class="tag">Start time, weather, light and avalanches</div></div>
+  <p class="lead">The route card shows the essentials. Tap the info button <b>ⓘ</b> next to the elevation profile, or the weather line, to see everything about the route on one card, and to share the route with the people you go with.</p>
+  <h3>Choose when you start</h3>
+  <p>Above the stops it says <span class="ui">Start</span> with <span class="ui">now</span> and the date and time. Tap the time to choose another, for example early tomorrow. The route is calculated again from then, and the times at each stop, the public transport departures, the daylight and the weather follow. The arrow next to it sets the start back to now. Guidance is always calculated from where you are when you tap <span class="ui">Start</span>, and the start time isn't kept when the route is saved.</p>
+  <h3>About the route</h3>
+  <ul>
+    <li><b>Overview:</b> start, arrival, travel time and length.</li>
+    <li><b>Along the way:</b> what the route follows, and how far: road, roads and cycle paths, roads and paths, ski trail, off-trail, ferry and public transport. Apple Maps doesn't tell roads from paths when you walk. On ski trips the ski trails are from Kartverket's trail database, and the rest shows as <span class="ui">Off-trail, without ski trail</span>.</li>
+    <li><b>Light:</b> when it is light and dark where the route starts, and a warning if you will be out in the dark.</li>
+    <li><b>Weather along the route:</b> temperature, wind and precipitation where you are when you get there, for a point about every half hour, taking the elevation into account. Each point also shows the light: ● dark, ◐ dawn, ○ daylight and ◑ dusk. The line turns orange with wind of 15 m/s or more. The weather is part of AdMontes Pluss.</li>
+    <li><b>Avalanches:</b> today's danger level from Varsom with the region and main text, whether the route goes through steep terrain or runout zones, and a link to Varsom.</li>
+  </ul>
+  <div class="warn"><b>Ski routes are only suggestions</b>For ski trips, <span class="ui">Only a suggested route</span> shows at the top of the card and of the PDF. The ski route is calculated from maps and terrain data, not skied or assessed by anyone, and doesn't replace your own judgement of avalanche danger, snow conditions, weather and terrain along the way.</div>
+  <h3>Share the route</h3>
+  <ol class="steps">
+    <li>Open <span class="ui">About the route</span> and tap <span class="ui">Share route</span>, the share button at the top left.</li>
+    <li>After a couple of seconds the share sheet appears. Send with Messages, Messenger, email or AirDrop, or save to Files.</li>
+  </ol>
+  <p>The recipient doesn't need AdMontes. You share two files:</p>
+  <ul>
+    <li><b>A PDF</b> with Kartverket's topographic map showing the route and numbered stops, the times, the stops, what the route follows, light, weather and avalanche danger. The weather is included when you have AdMontes Pluss.</li>
+    <li><b>A GPX file</b> with the route and the stops, which can be opened in other map apps.</li>
+  </ul>
+  <div class="info"><b>Good to know</b>Times and weather are estimates. The weather covers about nine days ahead, and without a connection the last forecast fetched nearby is used. The map in the PDF comes from maps you have viewed or downloaded first.</div>
 </section>
 
 <!-- 9 -->
@@ -492,7 +520,7 @@
     <li>Without guidance you can <span class="ui">Record Track</span> and <span class="ui">Stop and Save</span> from the watch. The recording takes place on your iPhone.</li>
   </ul>
   <h3>Control Center, Action button and Siri</h3>
-  <p>Add <span class="ui">Recording Track</span> from AdMontes to Control Center, the Lock Screen or the Action button. One tap opens AdMontes and starts recording. Another tap stops recording and saves the track in My Trips without opening the app. You can also use the actions in Shortcuts, or Siri with the Norwegian phrases «Start sporopptak i AdMontes» and «Stopp sporopptak i AdMontes».</p>
+  <p>Add <span class="ui">Recording Track</span> from AdMontes to Control Center, the Lock Screen or the Action button. One tap opens AdMontes and starts recording. Another tap stops recording and saves the track in My Trips without opening the app. You can also use the actions in Shortcuts, or Siri with the Norwegian phrases «Start sporopptak i AdMontes» and «Stopp sporopptak i AdMontes». With Siri in CarPlay, recording starts without opening the app on your phone.</p>
   <h3>CarPlay</h3>
   <p>Start guidance on your iPhone before you drive. When your iPhone is connected to the car, guidance shows on the CarPlay display: an arrow and the distance to the next turn, the road to take, how far and how long is left to your destination, and the speed limit. Instructions are spoken through the car's speakers, and guidance ends by itself when you arrive. AdMontes does not show a map in CarPlay.</p>
 </section>
@@ -511,9 +539,10 @@
         <tr><td>Offline maps: download an area and Prepare for Trip (chapter 11)</td><td style="white-space:nowrap">1 area</td></tr>
         <tr><td>Guidance with spoken directions, compass, Lock Screen, Apple Watch and CarPlay (chapters 7 and 14)</td><td style="white-space:nowrap">2 trips</td></tr>
         <tr><td>Routes with several stops (chapter 8)</td><td style="white-space:nowrap">1 route</td></tr>
+        <tr><td>Weather along the route (chapter 8)</td><td style="white-space:nowrap">3 times</td></tr>
       </table>
       <h3>Always free</h3>
-      <p>The maps, search, information about a point, trails and cabins, directions to a place, public transport, track recording and My Trips, maps you have viewed, avalanche terrain and everything in chapter 13 on safety. During guidance, AdMontes always warns you about avalanche terrain.</p>
+      <p>The maps, search, information about a point, trails and cabins, directions to a place, public transport, track recording and My Trips, maps you have viewed, avalanche terrain, light and avalanche danger in About the route, sharing the route and everything in chapter 13 on safety. During guidance, AdMontes always warns you about avalanche terrain.</p>
       <h3>Try before you buy</h3>
       <p>Each Pluss feature can be used a few times for free. The top of the map shows how many tries you have left, for example <i>Viewshed: 2 of 3 free left</i>. Tap the line to read about Pluss. The free tries are counted on the phone and are never reset.</p>
     </div>
