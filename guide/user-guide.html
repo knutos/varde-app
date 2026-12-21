@@ -276,9 +276,10 @@
       <ul>
         <li><b>Public transport</b> uses Entur, with real-time data and changes. If no journey goes all the way, the trip goes to the nearest stop and you walk the rest.</li>
         <li><b>Walk</b> and <b>Bicycle</b> follow paths and roads.</li>
-        <li><b>Car</b> can include ferries. Waiting times and ferry departures are not included.</li>
-        <li><b>Ski</b> finds a route through the terrain, up to 40 km in a straight line, avoiding terrain steeper than 30° and keeping as far as possible from runout zones, roads and buildings. It follows DNT's staked routes where they go the right way, shown dashed. If it makes a detour around runout zones, it says how much longer it takes, and the shortest way is dotted red. <span class="ui">Avoid water</span> in <span class="ui">Maps and views</span> keeps the route off lakes and rivers. A ski route is only a suggestion and has no guidance (chapter 12).</li>
+        <li><b>Car</b> can include ferries. Waiting times and ferry departures are not included. At a closed barrier the drive ends, and the rest goes without the car (see Closed barriers in chapter 8).</li>
+        <li><b>Ski</b> finds a route through the terrain, up to 40 km in a straight line, avoiding terrain steeper than 30° and keeping as far as possible from runout zones, roads and buildings. It follows DNT's staked routes where they go the right way, shown dashed. Other ski trails are not included: for groomed tracks, see sporet.no and løyper.net. If it makes a detour around runout zones, it says how much longer it takes, and the shortest way is dotted red. <span class="ui">Avoid water</span> in <span class="ui">Maps and views</span> keeps the route off lakes and rivers. A ski route is only a suggestion and has no guidance (chapter 12).</li>
       </ul>
+      <p>Tap an option, then the info button <b>ⓘ</b> or the weather line, for <span class="ui">About the route</span> (chapter 8).</p>
       <h3>Where the trip starts</h3>
       <p>By default, the trip starts <span class="ui">From your location</span>. Tap it to <span class="ui">Choose where your trip starts</span>, and search for another place.</p>
       <h3>Walking time, climbing and daylight</h3>
@@ -338,18 +339,18 @@
 <!-- 8, continued -->
 <section class="sheet chapter" id="about-route">
   <div class="chapter-head"><div class="num">8</div><h2>About the route and sharing</h2><div class="tag">Start time, weather, light and avalanches</div></div>
-  <p class="lead">The route card shows the essentials. Tap the info button <b>ⓘ</b> next to the elevation profile, or the weather line, to see everything about the route on one card, and to share the route with the people you go with.</p>
+  <p class="lead">The route card, and an open option in the trip planner, show the essentials. Tap the info button <b>ⓘ</b> next to the elevation profile, or the weather line, to see everything about the route on one card, and to share the route with the people you go with.</p>
   <h3>Choose when you start</h3>
   <p>Above the stops it says <span class="ui">Start</span> with <span class="ui">now</span> and the date and time. Tap the time to choose another, for example early tomorrow. The route is calculated again from then, and the times at each stop, the public transport departures, the daylight and the weather follow. The arrow next to it sets the start back to now. Guidance is always calculated from where you are when you tap <span class="ui">Start</span>, and the start time isn't kept when the route is saved.</p>
   <h3>About the route</h3>
   <ul>
     <li><b>Overview:</b> start, arrival, travel time and length.</li>
-    <li><b>Along the way:</b> what the route follows, and how far: road, roads and cycle paths, roads and paths, ski trail, off-trail, ferry and public transport. Apple Maps doesn't tell roads from paths when you walk. On ski trips the ski trails are from Kartverket's trail database, and the rest shows as <span class="ui">Off-trail, without ski trail</span>.</li>
+    <li><b>Along the way:</b> what the route follows, and how far: road, roads and cycle paths, roads and paths, ski trail, off-trail, ferry and public transport. Apple Maps doesn't tell roads from paths when you walk. On ski trips the ski trails are only DNT's staked trails, and the rest shows as <span class="ui">Off-trail, without ski trail</span>.</li>
     <li><b>Light:</b> when it is light and dark where the route starts, and a warning if you will be out in the dark.</li>
-    <li><b>Weather along the route:</b> temperature, wind and precipitation where you are when you get there, for a point about every half hour, taking the elevation into account. Each point also shows the light: ● dark, ◐ dawn, ○ daylight and ◑ dusk. The line turns orange with wind of 15 m/s or more. The weather is part of AdMontes Pluss.</li>
+    <li><b>Weather along the route:</b> temperature, wind and precipitation where you are when you get there, for a point about every half hour, taking the elevation into account. Each point also shows the light: ● dark, ◐ dawn, ○ daylight and ◑ dusk. The line turns orange with wind of 15 m/s or more. On ski trips, today's snow depth from seNorge is shown too. The weather is part of AdMontes Pluss.</li>
     <li><b>Avalanches:</b> today's danger level from Varsom with the region and main text, whether the route goes through steep terrain or runout zones, and a link to Varsom.</li>
   </ul>
-  <div class="warn"><b>Ski routes are only suggestions</b>For ski trips, <span class="ui">Only a suggested route</span> shows at the top of the card and of the PDF. The ski route is calculated from maps and terrain data, not skied or assessed by anyone, and doesn't replace your own judgement of avalanche danger, snow conditions, weather and terrain along the way.</div>
+  <div class="warn"><b>Ski routes are only suggestions</b>For ski trips, <span class="ui">Only a suggested route</span> shows at the top of the card and of the PDF. The ski route is calculated from maps and terrain data, not skied or assessed by anyone, and doesn't replace your own judgement of avalanche danger, snow conditions, weather and terrain along the way. AdMontes only uses DNT's staked ski trails. For groomed tracks, see sporet.no and løyper.net, which the card links to.</div>
   <h3>Share the route</h3>
   <ol class="steps">
     <li>Open <span class="ui">About the route</span> and tap <span class="ui">Share route</span>, the share button at the top left.</li>
@@ -361,6 +362,33 @@
     <li><b>A GPX file</b> with the route and the stops, which can be opened in other map apps.</li>
   </ul>
   <div class="info"><b>Good to know</b>Times and weather are estimates. The weather covers about nine days ahead, and without a connection the last forecast fetched nearby is used. The map in the PDF comes from maps you have viewed or downloaded first.</div>
+</section>
+
+<!-- 8, closed barriers -->
+<section class="sheet chapter" id="barriers">
+  <div class="chapter-head"><div class="num">8</div><h2>Closed barriers</h2><div class="tag">Drive to the barrier, then go on without the car</div></div>
+  <p class="lead">Many roads towards the trailheads are closed with a barrier. AdMontes assumes you don't have a key: the car route ends at the barrier, and the rest goes on foot, by bike or on skis.</p>
+  <h3>How AdMontes finds barriers</h3>
+  <ul>
+    <li>The last 20 km before the destination are checked against locked barriers in the <b>National Road Database</b> (Norwegian Public Roads Administration), against barriers and roads marked closed or private in <b>OpenStreetMap</b>, and against barriers you have marked yourself.</li>
+    <li>A barrier only counts when it is on the road the route follows, not just up a side road. Toll barriers and unlocked barriers can be driven through.</li>
+    <li>If there is a car park up to 500 m before the barrier, the drive ends there.</li>
+  </ul>
+  <p>The card says for example <i>Closed barrier after 31.7 km. Drive there and walk the last 4.2 km, 1 h 10 min.</i> Guidance tells you before you reach the barrier, and in <span class="ui">About the route</span> the stretch beyond the barrier is shown on its own under <span class="ui">Along the way</span>.</p>
+  <h3>Walk, cycle or ski</h3>
+  <p>AdMontes recommends how to go on, based on today's snow depth at the barrier from seNorge, the time of year and how far it is:</p>
+  <table>
+    <tr><td>25 cm of snow or more</td><td>Skis. Roads behind barriers are usually not ploughed.</td></tr>
+    <tr><td>3–25 cm of snow</td><td>Walk. Too little for skis and too much for a bike.</td></tr>
+    <tr><td>No snow, 5 km or more</td><td>Bike, but walk in December–March, when it can be icy.</td></tr>
+    <tr><td>No snow, shorter</td><td>Walk.</td></tr>
+    <tr><td>No snow data</td><td>The time of year decides.</td></tr>
+  </table>
+  <p>If you prefer something else, tap <span class="ui">Beyond the barrier</span> below the recommendation and choose <span class="ui">Walk</span>, <span class="ui">Bicycle</span> or <span class="ui">Ski</span>. Your choice is remembered, and the recommendation turns orange when you go against it. Choose <span class="ui">Recommended</span> to let AdMontes choose again.</p>
+  <p>By <b>bike</b> you cycle as far as there is a road or cycle path. Where the road ends, the snow is checked again, and the rest is on foot or on skis: <i>Where the road ends: skis, 40 cm of snow there today.</i></p>
+  <h3>Mark a barrier yourself</h3>
+  <p>Is a barrier missing, or does the route stop at a barrier that is open? Touch and hold the road where the barrier is, and tap <span class="ui">Mark barrier</span> in the card. Choose <span class="ui">Closed barrier here</span> or <span class="ui">The barrier here is open</span>. The mark is stored on your phone and applies to all routes afterwards. Tap <span class="ui">Remove</span> to take it away.</p>
+  <div class="info"><b>Good to know</b>The snow depth is today's, even when you choose a start time in the future. Where you have to leave the bike depends on where Apple Maps has a road or cycle path.</div>
 </section>
 
 <!-- 9 -->
