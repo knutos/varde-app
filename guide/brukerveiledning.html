@@ -277,7 +277,7 @@
         <li><b>Kollektiv</b> bruker Entur, med sanntid og bytter. Går ingen kollektivreise helt fram, vises reisen til nærmeste stopp, og så går du resten.</li>
         <li><b>Gå</b> og <b>Sykkel</b> følger stier og veier.</li>
         <li><b>Bil</b> kan ta med ferjer. Ventetid og avgangstider på ferjene er ikke regnet med. Ved en stengt bom slutter bilturen, og resten går uten bil (se Stengte bommer i kapittel 8).</li>
-        <li><b>Ski</b> går i terrenget, opptil 40 km i luftlinje, utenom terreng over 30° og unna utløpsområder, veier og hus, og følger DNTs kvistede løyper, vist stiplet. Andre skiløyper er ikke med: preparerte løyper med skispor finner du på sporet.no og løyper.net. Ved omvei rundt utløpsområder vises den korteste veien prikket rødt. <span class="ui">Unngå vann</span> i <span class="ui">Kart og visninger</span> holder ruten unna innsjøer og elver. Skiruten er bare et forslag og har ingen veiledning (kapittel 12).</li>
+        <li><b>Ski</b> går i terrenget, opptil 40 km i luftlinje, utenom terreng over 30° og unna utløpsområder, veier og hus, og følger DNTs kvistede løyper, vist stiplet. Den holder seg på løypa eller utenfor den over lengre strekninger, uten korte avstikkere inn på løypa. Andre skiløyper er ikke med: preparerte løyper med skispor finner du på sporet.no og løyper.net. Ved omvei rundt utløpsområder vises den korteste veien prikket rødt. <span class="ui">Unngå vann</span> i <span class="ui">Kart og visninger</span> holder ruten unna innsjøer og elver. Skiruten er bare et forslag og har ingen veiledning (kapittel 12).</li>
       </ul>
       <p>Trykk på et alternativ, og så på infoknappen <b>ⓘ</b> eller værlinjen, for <span class="ui">Om ruten</span> (kapittel 8).</p>
       <h3>Hvor reisen starter</h3>
@@ -344,7 +344,7 @@
   <p>Over stoppene står <span class="ui">Start</span> med <span class="ui">nå</span> og dato og klokkeslett. Trykk på tidspunktet for å velge et annet, for eksempel i morgen tidlig. Ruten beregnes på nytt fra da, og tidene til hvert stopp, kollektivavgangene, dagslyset og været følger med. Pilen ved siden av setter starten tilbake til nå. Veiledningen regnes alltid fra der du står når du trykker <span class="ui">Start</span>, og starttiden huskes ikke når ruten lagres.</p>
   <h3>Om ruten</h3>
   <ul>
-    <li><b>Oversikt:</b> start, fremme, reisetid og lengde.</li>
+    <li><b>Oversikt:</b> start, fremme, gangtid eller reisetid og lengde. Til fots, på sykkel og på ski står det gangtid, med bil og kollektiv reisetid.</li>
     <li><b>Underveis:</b> hva ruten følger, og hvor langt: vei, vei og sykkelvei, vei og sti, skiløype, i terrenget, ferje og kollektiv. Apple Kart skiller ikke vei fra sti når du går. På skiturer er skiløypene bare DNTs kvistede løyper, og resten står som <span class="ui">I terrenget, uten løype</span>.</li>
     <li><b>Lys:</b> når det er lyst og mørkt der ruten starter, og en advarsel om du går i mørket.</li>
     <li><b>Vær langs ruten:</b> temperatur, vind og nedbør der du er når du er der, for et punkt omtrent hver halvtime, med høyden tatt med. Hvert punkt viser også lyset: ● mørke, ◐ gryning, ○ dagslys og ◑ skumring. Linjen blir oransje ved vind på 15 m/s eller mer. På skiturer står også dagens snødybde fra seNorge. Været er en del av AdMontes Pluss.</li>
@@ -358,7 +358,7 @@
   </ol>
   <p>Mottakeren trenger ikke AdMontes. Du deler to filer:</p>
   <ul>
-    <li><b>En PDF</b> med Kartverkets topografiske kart med ruten og nummererte stopp, tidene, stoppene, hva ruten følger, lys, vær og skredfare. Været er med når du har AdMontes Pluss.</li>
+    <li><b>En PDF</b> med Kartverkets topografiske kart med ruten og nummererte stopp, tidene, hva ruten følger, høydeprofilen, stoppene, lys, vær og skredfare. Været er med når du har AdMontes Pluss.</li>
     <li><b>En GPX-fil</b> med ruten og stoppene, som kan åpnes i andre kartapper.</li>
   </ul>
   <div class="info"><b>Godt å vite</b>Tider og vær er anslag. Været gjelder omtrent ni dager fram, og uten nett brukes den siste værmeldingen som er hentet i nærheten. Kartet i PDF-en hentes fra kart du har sett eller lastet ned først.</div>
@@ -378,7 +378,7 @@
   <h3>Gå, sykle eller gå på ski</h3>
   <p>AdMontes anbefaler hvordan du kommer deg videre, etter dagens snødybde ved bommen fra seNorge, tiden på året og hvor langt det er fram:</p>
   <table>
-    <tr><td>25 cm snø eller mer</td><td>Ski. Veier bak bom brøytes som regel ikke.</td></tr>
+    <tr><td>25 cm snø eller mer</td><td>Ski. Veier bak bom brøytes som regel ikke, og skiruten følger veier og stier innenfor bommen der det går fortere enn i terrenget.</td></tr>
     <tr><td>3–25 cm snø</td><td>Gå. For lite for ski og for mye for sykkel.</td></tr>
     <tr><td>Bart, 5 km eller mer</td><td>Sykkel, men gå i desember–mars, da det kan være glatt.</td></tr>
     <tr><td>Bart, kortere</td><td>Gå.</td></tr>
@@ -597,7 +597,7 @@
     <tr><td>Kartverket</td><td>Topografiske kart, sjøkart, terrenghøyde, tidevann, adresser, stedsnavn, turruter og hytter</td></tr>
     <tr><td>Apple</td><td>Kart, flyfoto, stedssøk og veibeskrivelse for bil, gange og sykkel</td></tr>
     <tr><td>Entur</td><td>Kollektivreiser, holdeplasser og sanntidsavganger</td></tr>
-    <tr><td>Statens vegvesen</td><td>Fartsgrenser og veitype fra Nasjonal vegdatabank (NLOD)</td></tr>
+    <tr><td>Statens vegvesen</td><td>Fartsgrenser, veitype og stengte bommer fra Nasjonal vegdatabank (NLOD)</td></tr>
     <tr><td>Meteorologisk institutt</td><td>Værvarsel</td></tr>
     <tr><td>NVE / Varsom</td><td>Snøskredvarsel, bratthetskart og aktsomhetskart for snøskred</td></tr>
     <tr><td>seNorge / NVE</td><td>Snødybde, nysnø siste døgn og skiføre</td></tr>

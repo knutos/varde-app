@@ -277,7 +277,7 @@
         <li><b>Public transport</b> uses Entur, with real-time data and changes. If no journey goes all the way, the trip goes to the nearest stop and you walk the rest.</li>
         <li><b>Walk</b> and <b>Bicycle</b> follow paths and roads.</li>
         <li><b>Car</b> can include ferries. Waiting times and ferry departures are not included. At a closed barrier the drive ends, and the rest goes without the car (see Closed barriers in chapter 8).</li>
-        <li><b>Ski</b> finds a route through the terrain, up to 40 km in a straight line, avoiding terrain steeper than 30° and keeping as far as possible from runout zones, roads and buildings. It follows DNT's staked routes where they go the right way, shown dashed. Other ski trails are not included: for groomed tracks, see sporet.no and løyper.net. If it makes a detour around runout zones, it says how much longer it takes, and the shortest way is dotted red. <span class="ui">Avoid water</span> in <span class="ui">Maps and views</span> keeps the route off lakes and rivers. A ski route is only a suggestion and has no guidance (chapter 12).</li>
+        <li><b>Ski</b> finds a route through the terrain, up to 40 km in a straight line, avoiding terrain steeper than 30° and keeping as far as possible from runout zones, roads and buildings. It follows DNT's staked routes where they go the right way, shown dashed. It stays on a trail or off it over longer stretches, without brief detours onto the trail. Other ski trails are not included: for groomed tracks, see sporet.no and løyper.net. If it makes a detour around runout zones, it says how much longer it takes, and the shortest way is dotted red. <span class="ui">Avoid water</span> in <span class="ui">Maps and views</span> keeps the route off lakes and rivers. A ski route is only a suggestion and has no guidance (chapter 12).</li>
       </ul>
       <p>Tap an option, then the info button <b>ⓘ</b> or the weather line, for <span class="ui">About the route</span> (chapter 8).</p>
       <h3>Where the trip starts</h3>
@@ -344,7 +344,7 @@
   <p>Above the stops it says <span class="ui">Start</span> with <span class="ui">now</span> and the date and time. Tap the time to choose another, for example early tomorrow. The route is calculated again from then, and the times at each stop, the public transport departures, the daylight and the weather follow. The arrow next to it sets the start back to now. Guidance is always calculated from where you are when you tap <span class="ui">Start</span>, and the start time isn't kept when the route is saved.</p>
   <h3>About the route</h3>
   <ul>
-    <li><b>Overview:</b> start, arrival, travel time and length.</li>
+    <li><b>Overview:</b> start, arrival, walking time or travel time, and length. On foot, by bike and on skis it says walking time; by car and public transport, travel time.</li>
     <li><b>Along the way:</b> what the route follows, and how far: road, roads and cycle paths, roads and paths, ski trail, off-trail, ferry and public transport. Apple Maps doesn't tell roads from paths when you walk. On ski trips the ski trails are only DNT's staked trails, and the rest shows as <span class="ui">Off-trail, without ski trail</span>.</li>
     <li><b>Light:</b> when it is light and dark where the route starts, and a warning if you will be out in the dark.</li>
     <li><b>Weather along the route:</b> temperature, wind and precipitation where you are when you get there, for a point about every half hour, taking the elevation into account. Each point also shows the light: ● dark, ◐ dawn, ○ daylight and ◑ dusk. The line turns orange with wind of 15 m/s or more. On ski trips, today's snow depth from seNorge is shown too. The weather is part of AdMontes Pluss.</li>
@@ -358,7 +358,7 @@
   </ol>
   <p>The recipient doesn't need AdMontes. You share two files:</p>
   <ul>
-    <li><b>A PDF</b> with Kartverket's topographic map showing the route and numbered stops, the times, the stops, what the route follows, light, weather and avalanche danger. The weather is included when you have AdMontes Pluss.</li>
+    <li><b>A PDF</b> with Kartverket's topographic map showing the route and numbered stops, the times, what the route follows, the elevation profile, the stops, light, weather and avalanche danger. The weather is included when you have AdMontes Pluss.</li>
     <li><b>A GPX file</b> with the route and the stops, which can be opened in other map apps.</li>
   </ul>
   <div class="info"><b>Good to know</b>Times and weather are estimates. The weather covers about nine days ahead, and without a connection the last forecast fetched nearby is used. The map in the PDF comes from maps you have viewed or downloaded first.</div>
@@ -378,7 +378,7 @@
   <h3>Walk, cycle or ski</h3>
   <p>AdMontes recommends how to go on, based on today's snow depth at the barrier from seNorge, the time of year and how far it is:</p>
   <table>
-    <tr><td>25 cm of snow or more</td><td>Skis. Roads behind barriers are usually not ploughed.</td></tr>
+    <tr><td>25 cm of snow or more</td><td>Skis. Roads behind barriers are usually not ploughed, and the ski route follows roads and paths beyond the barrier where that is faster than the terrain.</td></tr>
     <tr><td>3–25 cm of snow</td><td>Walk. Too little for skis and too much for a bike.</td></tr>
     <tr><td>No snow, 5 km or more</td><td>Bike, but walk in December–March, when it can be icy.</td></tr>
     <tr><td>No snow, shorter</td><td>Walk.</td></tr>
@@ -597,7 +597,7 @@
     <tr><td>Norwegian Mapping Authority</td><td>Topographic maps, nautical charts, terrain elevation, tides, addresses, place names, trails and cabins</td></tr>
     <tr><td>Apple</td><td>Maps, aerial imagery, place search and directions for car, walking and cycling</td></tr>
     <tr><td>Entur</td><td>Public transport journeys, stops and real-time departures</td></tr>
-    <tr><td>Norwegian Public Roads Administration</td><td>Speed limits and road types from the National Road Database (NLOD)</td></tr>
+    <tr><td>Norwegian Public Roads Administration</td><td>Speed limits, road types and closed barriers from the National Road Database (NLOD)</td></tr>
     <tr><td>Norwegian Meteorological Institute</td><td>Weather forecasts</td></tr>
     <tr><td>NVE / Varsom</td><td>Avalanche warnings, slope maps and avalanche susceptibility maps</td></tr>
     <tr><td>seNorge / NVE</td><td>Snow depth, new snow in the last 24 hours and ski conditions</td></tr>
